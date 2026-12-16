@@ -1,0 +1,5858 @@
+{
+ "name": "Wayzy Demo Market",
+ "note": "Simulated store for demos. Layout, products and prices are sample data.",
+ "units": "metres; x east, y south (towards entrance), z up",
+ "size": [
+  54,
+  40
+ ],
+ "wallHeight": 5,
+ "footprint": [
+  [
+   0,
+   4
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   46,
+   0
+  ],
+  [
+   50,
+   4
+  ],
+  [
+   50,
+   23
+  ],
+  [
+   54,
+   27
+  ],
+  [
+   54,
+   35
+  ],
+  [
+   42,
+   40
+  ],
+  [
+   9,
+   40
+  ],
+  [
+   0,
+   32
+  ]
+ ],
+ "entrance": {
+  "id": "ENTRANCE",
+  "name": "Entrance",
+  "a": [
+   0,
+   32
+  ],
+  "b": [
+   9,
+   40
+  ],
+  "door": [
+   4.5,
+   36
+  ]
+ },
+ "exit": {
+  "id": "EXIT",
+  "name": "Exit",
+  "a": [
+   54,
+   35
+  ],
+  "b": [
+   42,
+   40
+  ],
+  "door": [
+   48,
+   37.5
+  ]
+ },
+ "zones": [
+  {
+   "id": "produce",
+   "name": "Fresh produce",
+   "color": "#E7F5E1",
+   "poly": [
+    [
+     1,
+     6
+    ],
+    [
+     10.4,
+     6
+    ],
+    [
+     10.4,
+     27.5
+    ],
+    [
+     1,
+     27.5
+    ],
+    [
+     1,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "deli",
+   "name": "Butcher · Fish · Deli",
+   "color": "#FDECEC",
+   "poly": [
+    [
+     4.5,
+     1
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     14,
+     4.2
+    ],
+    [
+     2.2,
+     4.2
+    ]
+   ]
+  },
+  {
+   "id": "dairy",
+   "name": "Dairy & chilled",
+   "color": "#E6F1FB",
+   "poly": [
+    [
+     14.5,
+     0.4
+    ],
+    [
+     43.5,
+     0.4
+    ],
+    [
+     43.5,
+     2.2
+    ],
+    [
+     14.5,
+     2.2
+    ]
+   ]
+  },
+  {
+   "id": "bakery",
+   "name": "Bakery",
+   "color": "#FBF1E3",
+   "poly": [
+    [
+     44,
+     0.5
+    ],
+    [
+     46,
+     0.5
+    ],
+    [
+     49.5,
+     4
+    ],
+    [
+     49.5,
+     9.5
+    ],
+    [
+     44,
+     9.5
+    ]
+   ]
+  },
+  {
+   "id": "frozen",
+   "name": "Frozen",
+   "color": "#E3F3F8",
+   "poly": [
+    [
+     45.6,
+     10
+    ],
+    [
+     49.6,
+     10
+    ],
+    [
+     49.6,
+     23
+    ],
+    [
+     45.6,
+     23
+    ]
+   ]
+  },
+  {
+   "id": "pharmacy",
+   "name": "Pharmacy",
+   "color": "#F1ECFA",
+   "poly": [
+    [
+     50.2,
+     24.5
+    ],
+    [
+     53.6,
+     27.6
+    ],
+    [
+     53.6,
+     31.5
+    ],
+    [
+     50.2,
+     31.5
+    ]
+   ]
+  },
+  {
+   "id": "cafe",
+   "name": "Café",
+   "color": "#FFF4D6",
+   "poly": [
+    [
+     45,
+     32.5
+    ],
+    [
+     53.5,
+     32.5
+    ],
+    [
+     53.5,
+     35
+    ],
+    [
+     46,
+     38.4
+    ],
+    [
+     45,
+     38.4
+    ]
+   ]
+  },
+  {
+   "id": "checkout",
+   "name": "Checkouts",
+   "color": "#EEF0F3",
+   "poly": [
+    [
+     13,
+     30.5
+    ],
+    [
+     42.5,
+     30.5
+    ],
+    [
+     42.5,
+     35.5
+    ],
+    [
+     13,
+     35.5
+    ]
+   ]
+  }
+ ],
+ "gondola": {
+  "depth": 1.2,
+  "height": 2,
+  "shelves": [
+   0.12,
+   0.5,
+   0.88,
+   1.26,
+   1.64
+  ],
+  "bay": 1.25
+ },
+ "gondolas": [
+  {
+   "id": "G0N",
+   "index": 0,
+   "x": 12.4,
+   "y0": 6,
+   "y1": 14.75,
+   "depth": 1.2,
+   "height": 2
+  },
+  {
+   "id": "G0S",
+   "index": 0,
+   "x": 12.4,
+   "y0": 16.75,
+   "y1": 25.5,
+   "depth": 1.2,
+   "height": 2
+  },
+  {
+   "id": "G1N",
+   "index": 1,
+   "x": 15.8,
+   "y0": 6,
+   "y1": 14.75,
+   "depth": 1.2,
+   "height": 2
+  },
+  {
+   "id": "G1S",
+   "index": 1,
+   "x": 15.8,
+   "y0": 16.75,
+   "y1": 25.5,
+   "depth": 1.2,
+   "height": 2
+  },
+  {
+   "id": "G2N",
+   "index": 2,
+   "x": 19.2,
+   "y0": 6,
+   "y1": 14.75,
+   "depth": 1.2,
+   "height": 2
+  },
+  {
+   "id": "G2S",
+   "index": 2,
+   "x": 19.2,
+   "y0": 16.75,
+   "y1": 25.5,
+   "depth": 1.2,
+   "height": 2
+  },
+  {
+   "id": "G3N",
+   "index": 3,
+   "x": 22.6,
+   "y0": 6,
+   "y1": 14.75,
+   "depth": 1.2,
+   "height": 2
+  },
+  {
+   "id": "G3S",
+   "index": 3,
+   "x": 22.6,
+   "y0": 16.75,
+   "y1": 25.5,
+   "depth": 1.2,
+   "height": 2
+  },
+  {
+   "id": "G4N",
+   "index": 4,
+   "x": 26,
+   "y0": 6,
+   "y1": 14.75,
+   "depth": 1.2,
+   "height": 2
+  },
+  {
+   "id": "G4S",
+   "index": 4,
+   "x": 26,
+   "y0": 16.75,
+   "y1": 25.5,
+   "depth": 1.2,
+   "height": 2
+  },
+  {
+   "id": "G5N",
+   "index": 5,
+   "x": 29.4,
+   "y0": 6,
+   "y1": 14.75,
+   "depth": 1.2,
+   "height": 2
+  },
+  {
+   "id": "G5S",
+   "index": 5,
+   "x": 29.4,
+   "y0": 16.75,
+   "y1": 25.5,
+   "depth": 1.2,
+   "height": 2
+  },
+  {
+   "id": "G6N",
+   "index": 6,
+   "x": 32.8,
+   "y0": 6,
+   "y1": 14.75,
+   "depth": 1.2,
+   "height": 2
+  },
+  {
+   "id": "G6S",
+   "index": 6,
+   "x": 32.8,
+   "y0": 16.75,
+   "y1": 25.5,
+   "depth": 1.2,
+   "height": 2
+  },
+  {
+   "id": "G7N",
+   "index": 7,
+   "x": 36.2,
+   "y0": 6,
+   "y1": 14.75,
+   "depth": 1.2,
+   "height": 2
+  },
+  {
+   "id": "G7S",
+   "index": 7,
+   "x": 36.2,
+   "y0": 16.75,
+   "y1": 25.5,
+   "depth": 1.2,
+   "height": 2
+  },
+  {
+   "id": "G8N",
+   "index": 8,
+   "x": 39.6,
+   "y0": 6,
+   "y1": 14.75,
+   "depth": 1.2,
+   "height": 2
+  },
+  {
+   "id": "G8S",
+   "index": 8,
+   "x": 39.6,
+   "y0": 16.75,
+   "y1": 25.5,
+   "depth": 1.2,
+   "height": 2
+  },
+  {
+   "id": "G9N",
+   "index": 9,
+   "x": 43,
+   "y0": 6,
+   "y1": 14.75,
+   "depth": 1.2,
+   "height": 2
+  },
+  {
+   "id": "G9S",
+   "index": 9,
+   "x": 43,
+   "y0": 16.75,
+   "y1": 25.5,
+   "depth": 1.2,
+   "height": 2
+  }
+ ],
+ "aisles": [
+  {
+   "n": 1,
+   "name": "Breakfast & cereals · Spreads & honey",
+   "halves": {
+    "N": "Breakfast & cereals",
+    "S": "Spreads & honey"
+   },
+   "x": 14.1,
+   "x0": 13,
+   "x1": 15.2,
+   "y0": 6,
+   "y1": 25.5
+  },
+  {
+   "n": 2,
+   "name": "Rice & grains · Flour & pulses",
+   "halves": {
+    "N": "Rice & grains",
+    "S": "Flour & pulses"
+   },
+   "x": 17.5,
+   "x0": 16.4,
+   "x1": 18.6,
+   "y0": 6,
+   "y1": 25.5
+  },
+  {
+   "n": 3,
+   "name": "Pasta & noodles · Sauces & world food",
+   "halves": {
+    "N": "Pasta & noodles",
+    "S": "Sauces & world food"
+   },
+   "x": 20.9,
+   "x0": 19.8,
+   "x1": 22,
+   "y0": 6,
+   "y1": 25.5
+  },
+  {
+   "n": 4,
+   "name": "Canned food · Jars & pickles",
+   "halves": {
+    "N": "Canned food",
+    "S": "Jars & pickles"
+   },
+   "x": 24.3,
+   "x0": 23.2,
+   "x1": 25.4,
+   "y0": 6,
+   "y1": 25.5
+  },
+  {
+   "n": 5,
+   "name": "Tea & coffee · Hot chocolate & creamers",
+   "halves": {
+    "N": "Tea & coffee",
+    "S": "Hot chocolate & creamers"
+   },
+   "x": 27.7,
+   "x0": 26.6,
+   "x1": 28.8,
+   "y0": 6,
+   "y1": 25.5
+  },
+  {
+   "n": 6,
+   "name": "Biscuits & sweets · Chips & snacks",
+   "halves": {
+    "N": "Biscuits & sweets",
+    "S": "Chips & snacks"
+   },
+   "x": 31.1,
+   "x0": 30,
+   "x1": 32.2,
+   "y0": 6,
+   "y1": 25.5
+  },
+  {
+   "n": 7,
+   "name": "Baking & desserts · Spices & oils",
+   "halves": {
+    "N": "Baking & desserts",
+    "S": "Spices & oils"
+   },
+   "x": 34.5,
+   "x0": 33.4,
+   "x1": 35.6,
+   "y0": 6,
+   "y1": 25.5
+  },
+  {
+   "n": 8,
+   "name": "Water & juices · Soft drinks",
+   "halves": {
+    "N": "Water & juices",
+    "S": "Soft drinks"
+   },
+   "x": 37.9,
+   "x0": 36.8,
+   "x1": 39,
+   "y0": 6,
+   "y1": 25.5
+  },
+  {
+   "n": 9,
+   "name": "Household cleaning · Paper & laundry",
+   "halves": {
+    "N": "Household cleaning",
+    "S": "Paper & laundry"
+   },
+   "x": 41.3,
+   "x0": 40.2,
+   "x1": 42.4,
+   "y0": 6,
+   "y1": 25.5
+  },
+  {
+   "n": 10,
+   "name": "Pet food · Frozen food",
+   "halves": {
+    "N": "Pet food",
+    "S": "Frozen food"
+   },
+   "x": 44.6,
+   "x0": 43.6,
+   "x1": 45.6,
+   "y0": 6,
+   "y1": 25.5
+  }
+ ],
+ "fixtures": [
+  {
+   "type": "fridge",
+   "x": 15.7,
+   "y": 1,
+   "w": 2.35,
+   "d": 1,
+   "face": "S",
+   "zone": "dairy",
+   "bay": 1
+  },
+  {
+   "type": "fridge",
+   "x": 18.1,
+   "y": 1,
+   "w": 2.35,
+   "d": 1,
+   "face": "S",
+   "zone": "dairy",
+   "bay": 2
+  },
+  {
+   "type": "fridge",
+   "x": 20.5,
+   "y": 1,
+   "w": 2.35,
+   "d": 1,
+   "face": "S",
+   "zone": "dairy",
+   "bay": 3
+  },
+  {
+   "type": "fridge",
+   "x": 22.9,
+   "y": 1,
+   "w": 2.35,
+   "d": 1,
+   "face": "S",
+   "zone": "dairy",
+   "bay": 4
+  },
+  {
+   "type": "fridge",
+   "x": 25.3,
+   "y": 1,
+   "w": 2.35,
+   "d": 1,
+   "face": "S",
+   "zone": "dairy",
+   "bay": 5
+  },
+  {
+   "type": "fridge",
+   "x": 27.7,
+   "y": 1,
+   "w": 2.35,
+   "d": 1,
+   "face": "S",
+   "zone": "dairy",
+   "bay": 6
+  },
+  {
+   "type": "fridge",
+   "x": 30.1,
+   "y": 1,
+   "w": 2.35,
+   "d": 1,
+   "face": "S",
+   "zone": "dairy",
+   "bay": 7
+  },
+  {
+   "type": "fridge",
+   "x": 32.5,
+   "y": 1,
+   "w": 2.35,
+   "d": 1,
+   "face": "S",
+   "zone": "dairy",
+   "bay": 8
+  },
+  {
+   "type": "fridge",
+   "x": 34.9,
+   "y": 1,
+   "w": 2.35,
+   "d": 1,
+   "face": "S",
+   "zone": "dairy",
+   "bay": 9
+  },
+  {
+   "type": "fridge",
+   "x": 37.3,
+   "y": 1,
+   "w": 2.35,
+   "d": 1,
+   "face": "S",
+   "zone": "dairy",
+   "bay": 10
+  },
+  {
+   "type": "fridge",
+   "x": 39.7,
+   "y": 1,
+   "w": 2.35,
+   "d": 1,
+   "face": "S",
+   "zone": "dairy",
+   "bay": 11
+  },
+  {
+   "type": "fridge",
+   "x": 42.1,
+   "y": 1,
+   "w": 2.35,
+   "d": 1,
+   "face": "S",
+   "zone": "dairy",
+   "bay": 12
+  },
+  {
+   "type": "counter",
+   "x": 7,
+   "y": 2.4,
+   "w": 3.2,
+   "d": 1.1,
+   "zone": "deli",
+   "label": "Butcher",
+   "rot": 0
+  },
+  {
+   "type": "counter",
+   "x": 10.4,
+   "y": 2.4,
+   "w": 3.2,
+   "d": 1.1,
+   "zone": "deli",
+   "label": "Fish",
+   "rot": 0
+  },
+  {
+   "type": "counter",
+   "x": 13.4,
+   "y": 2.6,
+   "w": 2.2,
+   "d": 1.1,
+   "zone": "deli",
+   "label": "Deli",
+   "rot": 0
+  },
+  {
+   "type": "bakeryCounter",
+   "x": 46.6,
+   "y": 6.2,
+   "w": 1.2,
+   "d": 4.6,
+   "zone": "bakery",
+   "label": "Bakery"
+  },
+  {
+   "type": "breadRack",
+   "x": 44.8,
+   "y": 2.5,
+   "w": 1.6,
+   "d": 0.6,
+   "zone": "bakery"
+  },
+  {
+   "type": "breadRack",
+   "x": 44.8,
+   "y": 8.6,
+   "w": 1.6,
+   "d": 0.6,
+   "zone": "bakery"
+  },
+  {
+   "type": "freezer",
+   "x": 49.2,
+   "y": 10.9,
+   "w": 0.9,
+   "d": 2,
+   "face": "W",
+   "zone": "frozen",
+   "bay": 1
+  },
+  {
+   "type": "freezer",
+   "x": 49.2,
+   "y": 12.95,
+   "w": 0.9,
+   "d": 2,
+   "face": "W",
+   "zone": "frozen",
+   "bay": 2
+  },
+  {
+   "type": "freezer",
+   "x": 49.2,
+   "y": 15,
+   "w": 0.9,
+   "d": 2,
+   "face": "W",
+   "zone": "frozen",
+   "bay": 3
+  },
+  {
+   "type": "freezer",
+   "x": 49.2,
+   "y": 17.05,
+   "w": 0.9,
+   "d": 2,
+   "face": "W",
+   "zone": "frozen",
+   "bay": 4
+  },
+  {
+   "type": "freezer",
+   "x": 49.2,
+   "y": 19.1,
+   "w": 0.9,
+   "d": 2,
+   "face": "W",
+   "zone": "frozen",
+   "bay": 5
+  },
+  {
+   "type": "freezer",
+   "x": 49.2,
+   "y": 21.15,
+   "w": 0.9,
+   "d": 2,
+   "face": "W",
+   "zone": "frozen",
+   "bay": 6
+  },
+  {
+   "type": "chest",
+   "x": 47.2,
+   "y": 13.2,
+   "w": 1,
+   "d": 3.4,
+   "zone": "frozen"
+  },
+  {
+   "type": "chest",
+   "x": 47.2,
+   "y": 19.4,
+   "w": 1,
+   "d": 3.4,
+   "zone": "frozen"
+  },
+  {
+   "type": "produceWall",
+   "x": 1.1,
+   "y": 7,
+   "w": 1,
+   "d": 2.5,
+   "face": "E",
+   "zone": "produce",
+   "bay": 1
+  },
+  {
+   "type": "produceWall",
+   "x": 1.1,
+   "y": 9.6,
+   "w": 1,
+   "d": 2.5,
+   "face": "E",
+   "zone": "produce",
+   "bay": 2
+  },
+  {
+   "type": "produceWall",
+   "x": 1.1,
+   "y": 12.2,
+   "w": 1,
+   "d": 2.5,
+   "face": "E",
+   "zone": "produce",
+   "bay": 3
+  },
+  {
+   "type": "produceWall",
+   "x": 1.1,
+   "y": 14.8,
+   "w": 1,
+   "d": 2.5,
+   "face": "E",
+   "zone": "produce",
+   "bay": 4
+  },
+  {
+   "type": "produceWall",
+   "x": 1.1,
+   "y": 17.4,
+   "w": 1,
+   "d": 2.5,
+   "face": "E",
+   "zone": "produce",
+   "bay": 5
+  },
+  {
+   "type": "produceWall",
+   "x": 1.1,
+   "y": 20,
+   "w": 1,
+   "d": 2.5,
+   "face": "E",
+   "zone": "produce",
+   "bay": 6
+  },
+  {
+   "type": "produceWall",
+   "x": 1.1,
+   "y": 22.6,
+   "w": 1,
+   "d": 2.5,
+   "face": "E",
+   "zone": "produce",
+   "bay": 7
+  },
+  {
+   "type": "produceWall",
+   "x": 1.1,
+   "y": 25.2,
+   "w": 1,
+   "d": 2.5,
+   "face": "E",
+   "zone": "produce",
+   "bay": 8
+  },
+  {
+   "type": "produceTable",
+   "x": 4.4,
+   "y": 9.2,
+   "w": 1.6,
+   "d": 2.6,
+   "rot": 12,
+   "zone": "produce",
+   "bay": 1
+  },
+  {
+   "type": "produceTable",
+   "x": 7.8,
+   "y": 9.2,
+   "w": 1.6,
+   "d": 2.6,
+   "rot": -12,
+   "zone": "produce",
+   "bay": 2
+  },
+  {
+   "type": "produceTable",
+   "x": 4.4,
+   "y": 14.4,
+   "w": 1.6,
+   "d": 2.6,
+   "rot": 12,
+   "zone": "produce",
+   "bay": 3
+  },
+  {
+   "type": "produceTable",
+   "x": 7.8,
+   "y": 14.4,
+   "w": 1.6,
+   "d": 2.6,
+   "rot": -12,
+   "zone": "produce",
+   "bay": 4
+  },
+  {
+   "type": "produceTable",
+   "x": 4.4,
+   "y": 19.6,
+   "w": 1.6,
+   "d": 2.6,
+   "rot": 12,
+   "zone": "produce",
+   "bay": 5
+  },
+  {
+   "type": "produceTable",
+   "x": 7.8,
+   "y": 19.6,
+   "w": 1.6,
+   "d": 2.6,
+   "rot": -12,
+   "zone": "produce",
+   "bay": 6
+  },
+  {
+   "type": "produceTable",
+   "x": 6.1,
+   "y": 24.6,
+   "w": 1.6,
+   "d": 2.6,
+   "rot": 0,
+   "zone": "produce",
+   "bay": 7
+  },
+  {
+   "type": "endcap",
+   "x": 12.4,
+   "y": 5.45,
+   "w": 1.2,
+   "d": 0.6,
+   "promo": true
+  },
+  {
+   "type": "endcap",
+   "x": 12.4,
+   "y": 26.05,
+   "w": 1.2,
+   "d": 0.6,
+   "promo": true
+  },
+  {
+   "type": "endcap",
+   "x": 15.8,
+   "y": 5.45,
+   "w": 1.2,
+   "d": 0.6,
+   "promo": true
+  },
+  {
+   "type": "endcap",
+   "x": 15.8,
+   "y": 26.05,
+   "w": 1.2,
+   "d": 0.6,
+   "promo": true
+  },
+  {
+   "type": "endcap",
+   "x": 19.2,
+   "y": 5.45,
+   "w": 1.2,
+   "d": 0.6,
+   "promo": true
+  },
+  {
+   "type": "endcap",
+   "x": 19.2,
+   "y": 26.05,
+   "w": 1.2,
+   "d": 0.6,
+   "promo": true
+  },
+  {
+   "type": "endcap",
+   "x": 22.6,
+   "y": 5.45,
+   "w": 1.2,
+   "d": 0.6,
+   "promo": true
+  },
+  {
+   "type": "endcap",
+   "x": 22.6,
+   "y": 26.05,
+   "w": 1.2,
+   "d": 0.6,
+   "promo": true
+  },
+  {
+   "type": "endcap",
+   "x": 26,
+   "y": 5.45,
+   "w": 1.2,
+   "d": 0.6,
+   "promo": true
+  },
+  {
+   "type": "endcap",
+   "x": 26,
+   "y": 26.05,
+   "w": 1.2,
+   "d": 0.6,
+   "promo": true
+  },
+  {
+   "type": "endcap",
+   "x": 29.4,
+   "y": 5.45,
+   "w": 1.2,
+   "d": 0.6,
+   "promo": true
+  },
+  {
+   "type": "endcap",
+   "x": 29.4,
+   "y": 26.05,
+   "w": 1.2,
+   "d": 0.6,
+   "promo": true
+  },
+  {
+   "type": "endcap",
+   "x": 32.8,
+   "y": 5.45,
+   "w": 1.2,
+   "d": 0.6,
+   "promo": true
+  },
+  {
+   "type": "endcap",
+   "x": 32.8,
+   "y": 26.05,
+   "w": 1.2,
+   "d": 0.6,
+   "promo": true
+  },
+  {
+   "type": "endcap",
+   "x": 36.2,
+   "y": 5.45,
+   "w": 1.2,
+   "d": 0.6,
+   "promo": true
+  },
+  {
+   "type": "endcap",
+   "x": 36.2,
+   "y": 26.05,
+   "w": 1.2,
+   "d": 0.6,
+   "promo": true
+  },
+  {
+   "type": "endcap",
+   "x": 39.6,
+   "y": 5.45,
+   "w": 1.2,
+   "d": 0.6,
+   "promo": true
+  },
+  {
+   "type": "endcap",
+   "x": 39.6,
+   "y": 26.05,
+   "w": 1.2,
+   "d": 0.6,
+   "promo": true
+  },
+  {
+   "type": "endcap",
+   "x": 43,
+   "y": 5.45,
+   "w": 1.2,
+   "d": 0.6,
+   "promo": true
+  },
+  {
+   "type": "endcap",
+   "x": 43,
+   "y": 26.05,
+   "w": 1.2,
+   "d": 0.6,
+   "promo": true
+  },
+  {
+   "type": "checkout",
+   "x": 15.2,
+   "y": 32.8,
+   "w": 0.9,
+   "d": 3,
+   "lane": 1
+  },
+  {
+   "type": "checkout",
+   "x": 18.4,
+   "y": 32.8,
+   "w": 0.9,
+   "d": 3,
+   "lane": 2
+  },
+  {
+   "type": "checkout",
+   "x": 21.6,
+   "y": 32.8,
+   "w": 0.9,
+   "d": 3,
+   "lane": 3
+  },
+  {
+   "type": "checkout",
+   "x": 24.8,
+   "y": 32.8,
+   "w": 0.9,
+   "d": 3,
+   "lane": 4
+  },
+  {
+   "type": "checkout",
+   "x": 28,
+   "y": 32.8,
+   "w": 0.9,
+   "d": 3,
+   "lane": 5
+  },
+  {
+   "type": "checkout",
+   "x": 31.2,
+   "y": 32.8,
+   "w": 0.9,
+   "d": 3,
+   "lane": 6
+  },
+  {
+   "type": "selfCheckout",
+   "x": 35.4,
+   "y": 31.8,
+   "w": 0.9,
+   "d": 0.7,
+   "lane": "S1"
+  },
+  {
+   "type": "selfCheckout",
+   "x": 37.6,
+   "y": 31.8,
+   "w": 0.9,
+   "d": 0.7,
+   "lane": "S2"
+  },
+  {
+   "type": "selfCheckout",
+   "x": 35.4,
+   "y": 34,
+   "w": 0.9,
+   "d": 0.7,
+   "lane": "S3"
+  },
+  {
+   "type": "selfCheckout",
+   "x": 37.6,
+   "y": 34,
+   "w": 0.9,
+   "d": 0.7,
+   "lane": "S4"
+  },
+  {
+   "type": "serviceDesk",
+   "x": 41.6,
+   "y": 32.6,
+   "w": 1.4,
+   "d": 2.4,
+   "label": "Customer service"
+  },
+  {
+   "type": "pharmacyShelf",
+   "x": 53.1,
+   "y": 29.4,
+   "w": 0.6,
+   "d": 3.6,
+   "face": "W",
+   "zone": "pharmacy"
+  },
+  {
+   "type": "pharmacyShelf",
+   "x": 51.2,
+   "y": 25.6,
+   "w": 2.6,
+   "d": 0.6,
+   "face": "S",
+   "zone": "pharmacy",
+   "rot": 42
+  },
+  {
+   "type": "counter",
+   "x": 51,
+   "y": 30.4,
+   "w": 1,
+   "d": 1.8,
+   "zone": "pharmacy",
+   "label": "Pharmacy"
+  },
+  {
+   "type": "cafeCounter",
+   "x": 50.8,
+   "y": 33.4,
+   "w": 3.6,
+   "d": 0.8,
+   "zone": "cafe",
+   "label": "Café"
+  },
+  {
+   "type": "cafeTable",
+   "x": 47.3,
+   "y": 34.8,
+   "w": 0.8,
+   "d": 0.8,
+   "zone": "cafe"
+  },
+  {
+   "type": "cafeTable",
+   "x": 49.6,
+   "y": 35.6,
+   "w": 0.8,
+   "d": 0.8,
+   "zone": "cafe"
+  },
+  {
+   "type": "cafeTable",
+   "x": 47.6,
+   "y": 37,
+   "w": 0.8,
+   "d": 0.8,
+   "zone": "cafe"
+  },
+  {
+   "type": "trolleys",
+   "x": 9.4,
+   "y": 37.8,
+   "w": 2.4,
+   "d": 1.1
+  },
+  {
+   "type": "promoIsland",
+   "x": 11.8,
+   "y": 28.4,
+   "w": 2.2,
+   "d": 1.4,
+   "promo": true,
+   "label": "Winter offers"
+  }
+ ],
+ "products": [
+  {
+   "id": "P001",
+   "ean": "2990000000019",
+   "name": "Corn Flakes 500 g",
+   "price": 12.5,
+   "category": "Breakfast & cereals",
+   "shape": "box",
+   "color": "#E63946",
+   "aisle": 1,
+   "half": "N",
+   "side": "W",
+   "bay": 1,
+   "shelf": 3,
+   "x": 13.1,
+   "y": 6.68,
+   "z": 1.03,
+   "stand": [
+    13.65,
+    6.68
+   ],
+   "label": "Aisle 1 · back half · bay 1 · shelf 3"
+  },
+  {
+   "id": "P002",
+   "ean": "2990000000026",
+   "name": "Honey Oat Rings 375 g",
+   "price": 14.75,
+   "category": "Breakfast & cereals",
+   "shape": "box",
+   "color": "#D62828",
+   "aisle": 1,
+   "half": "N",
+   "side": "E",
+   "bay": 1,
+   "shelf": 2,
+   "x": 15.1,
+   "y": 6.68,
+   "z": 0.65,
+   "stand": [
+    14.55,
+    6.68
+   ],
+   "label": "Aisle 1 · back half · bay 1 · shelf 2"
+  },
+  {
+   "id": "P003",
+   "ean": "2990000000033",
+   "name": "Muesli Fruit & Nut 750 g",
+   "price": 22,
+   "category": "Breakfast & cereals",
+   "shape": "box",
+   "color": "#8AB17D",
+   "aisle": 1,
+   "half": "N",
+   "side": "W",
+   "bay": 3,
+   "shelf": 4,
+   "x": 13.1,
+   "y": 9.18,
+   "z": 1.41,
+   "stand": [
+    13.65,
+    9.18
+   ],
+   "label": "Aisle 1 · back half · bay 3 · shelf 4"
+  },
+  {
+   "id": "P004",
+   "ean": "2990000000040",
+   "name": "Rolled Oats 1 kg",
+   "price": 11.5,
+   "category": "Breakfast & cereals",
+   "shape": "box",
+   "color": "#264653",
+   "aisle": 1,
+   "half": "N",
+   "side": "E",
+   "bay": 3,
+   "shelf": 1,
+   "x": 15.1,
+   "y": 9.18,
+   "z": 0.27,
+   "stand": [
+    14.55,
+    9.18
+   ],
+   "label": "Aisle 1 · back half · bay 3 · shelf 1"
+  },
+  {
+   "id": "P005",
+   "ean": "2990000000057",
+   "name": "Chocolate Puffs 350 g",
+   "price": 15.25,
+   "category": "Breakfast & cereals",
+   "shape": "box",
+   "color": "#118AB2",
+   "aisle": 1,
+   "half": "N",
+   "side": "W",
+   "bay": 4,
+   "shelf": 3,
+   "x": 13.1,
+   "y": 10.43,
+   "z": 1.03,
+   "stand": [
+    13.65,
+    10.43
+   ],
+   "label": "Aisle 1 · back half · bay 4 · shelf 3"
+  },
+  {
+   "id": "P006",
+   "ean": "2990000000064",
+   "name": "Granola Almond 500 g",
+   "price": 24.5,
+   "category": "Breakfast & cereals",
+   "shape": "box",
+   "color": "#FB5607",
+   "aisle": 1,
+   "half": "N",
+   "side": "E",
+   "bay": 4,
+   "shelf": 2,
+   "x": 15.1,
+   "y": 10.43,
+   "z": 0.65,
+   "stand": [
+    14.55,
+    10.43
+   ],
+   "label": "Aisle 1 · back half · bay 4 · shelf 2"
+  },
+  {
+   "id": "P007",
+   "ean": "2990000000071",
+   "name": "Wheat Biscuits 24 pk",
+   "price": 13.75,
+   "category": "Breakfast & cereals",
+   "shape": "box",
+   "color": "#8AB17D",
+   "aisle": 1,
+   "half": "N",
+   "side": "W",
+   "bay": 6,
+   "shelf": 4,
+   "x": 13.1,
+   "y": 12.93,
+   "z": 1.41,
+   "stand": [
+    13.65,
+    12.93
+   ],
+   "label": "Aisle 1 · back half · bay 6 · shelf 4"
+  },
+  {
+   "id": "P008",
+   "ean": "2990000000088",
+   "name": "Bran Flakes 500 g",
+   "price": 13,
+   "category": "Breakfast & cereals",
+   "shape": "box",
+   "color": "#118AB2",
+   "aisle": 1,
+   "half": "N",
+   "side": "E",
+   "bay": 6,
+   "shelf": 5,
+   "x": 15.1,
+   "y": 12.93,
+   "z": 1.7899999999999998,
+   "stand": [
+    14.55,
+    12.93
+   ],
+   "label": "Aisle 1 · back half · bay 6 · shelf 5"
+  },
+  {
+   "id": "P009",
+   "ean": "2990000000095",
+   "name": "Sidr Honey 250 g",
+   "price": 45,
+   "category": "Spreads & honey",
+   "shape": "jar",
+   "color": "#118AB2",
+   "aisle": 1,
+   "half": "S",
+   "side": "W",
+   "bay": 1,
+   "shelf": 3,
+   "x": 13.1,
+   "y": 17.43,
+   "z": 1.03,
+   "stand": [
+    13.65,
+    17.43
+   ],
+   "label": "Aisle 1 · front half · bay 1 · shelf 3"
+  },
+  {
+   "id": "P010",
+   "ean": "2990000000101",
+   "name": "Wildflower Honey 500 g",
+   "price": 29.5,
+   "category": "Spreads & honey",
+   "shape": "jar",
+   "color": "#FB5607",
+   "aisle": 1,
+   "half": "S",
+   "side": "E",
+   "bay": 1,
+   "shelf": 2,
+   "x": 15.1,
+   "y": 17.43,
+   "z": 0.65,
+   "stand": [
+    14.55,
+    17.43
+   ],
+   "label": "Aisle 1 · front half · bay 1 · shelf 2"
+  },
+  {
+   "id": "P011",
+   "ean": "2990000000118",
+   "name": "Hazelnut Spread 400 g",
+   "price": 18.75,
+   "category": "Spreads & honey",
+   "shape": "jar",
+   "color": "#EF476F",
+   "aisle": 1,
+   "half": "S",
+   "side": "W",
+   "bay": 3,
+   "shelf": 4,
+   "x": 13.1,
+   "y": 19.93,
+   "z": 1.41,
+   "stand": [
+    13.65,
+    19.93
+   ],
+   "label": "Aisle 1 · front half · bay 3 · shelf 4"
+  },
+  {
+   "id": "P012",
+   "ean": "2990000000125",
+   "name": "Peanut Butter Smooth 340 g",
+   "price": 14.5,
+   "category": "Spreads & honey",
+   "shape": "jar",
+   "color": "#06D6A0",
+   "aisle": 1,
+   "half": "S",
+   "side": "E",
+   "bay": 3,
+   "shelf": 1,
+   "x": 15.1,
+   "y": 19.93,
+   "z": 0.27,
+   "stand": [
+    14.55,
+    19.93
+   ],
+   "label": "Aisle 1 · front half · bay 3 · shelf 1"
+  },
+  {
+   "id": "P013",
+   "ean": "2990000000132",
+   "name": "Strawberry Jam 450 g",
+   "price": 11.25,
+   "category": "Spreads & honey",
+   "shape": "jar",
+   "color": "#FFD166",
+   "aisle": 1,
+   "half": "S",
+   "side": "W",
+   "bay": 4,
+   "shelf": 3,
+   "x": 13.1,
+   "y": 21.18,
+   "z": 1.03,
+   "stand": [
+    13.65,
+    21.18
+   ],
+   "label": "Aisle 1 · front half · bay 4 · shelf 3"
+  },
+  {
+   "id": "P014",
+   "ean": "2990000000149",
+   "name": "Apricot Jam 450 g",
+   "price": 11.25,
+   "category": "Spreads & honey",
+   "shape": "jar",
+   "color": "#E9C46A",
+   "aisle": 1,
+   "half": "S",
+   "side": "E",
+   "bay": 4,
+   "shelf": 2,
+   "x": 15.1,
+   "y": 21.18,
+   "z": 0.65,
+   "stand": [
+    14.55,
+    21.18
+   ],
+   "label": "Aisle 1 · front half · bay 4 · shelf 2"
+  },
+  {
+   "id": "P015",
+   "ean": "2990000000156",
+   "name": "Date Syrup 400 g",
+   "price": 13.5,
+   "category": "Spreads & honey",
+   "shape": "jar",
+   "color": "#5E60CE",
+   "aisle": 1,
+   "half": "S",
+   "side": "W",
+   "bay": 6,
+   "shelf": 4,
+   "x": 13.1,
+   "y": 23.68,
+   "z": 1.41,
+   "stand": [
+    13.65,
+    23.68
+   ],
+   "label": "Aisle 1 · front half · bay 6 · shelf 4"
+  },
+  {
+   "id": "P016",
+   "ean": "2990000000163",
+   "name": "Tahini 300 g",
+   "price": 12,
+   "category": "Spreads & honey",
+   "shape": "jar",
+   "color": "#EF476F",
+   "aisle": 1,
+   "half": "S",
+   "side": "E",
+   "bay": 6,
+   "shelf": 5,
+   "x": 15.1,
+   "y": 23.68,
+   "z": 1.7899999999999998,
+   "stand": [
+    14.55,
+    23.68
+   ],
+   "label": "Aisle 1 · front half · bay 6 · shelf 5"
+  },
+  {
+   "id": "P017",
+   "ean": "2990000000170",
+   "name": "Basmati Rice 5 kg",
+   "price": 52,
+   "category": "Rice & grains",
+   "shape": "bag",
+   "color": "#EF476F",
+   "aisle": 2,
+   "half": "N",
+   "side": "W",
+   "bay": 1,
+   "shelf": 3,
+   "x": 16.5,
+   "y": 6.68,
+   "z": 1.03,
+   "stand": [
+    17.05,
+    6.68
+   ],
+   "label": "Aisle 2 · back half · bay 1 · shelf 3"
+  },
+  {
+   "id": "P018",
+   "ean": "2990000000187",
+   "name": "Basmati Rice 2 kg",
+   "price": 24.5,
+   "category": "Rice & grains",
+   "shape": "bag",
+   "color": "#E63946",
+   "aisle": 2,
+   "half": "N",
+   "side": "E",
+   "bay": 1,
+   "shelf": 2,
+   "x": 18.5,
+   "y": 6.68,
+   "z": 0.65,
+   "stand": [
+    17.95,
+    6.68
+   ],
+   "label": "Aisle 2 · back half · bay 1 · shelf 2"
+  },
+  {
+   "id": "P019",
+   "ean": "2990000000194",
+   "name": "Jasmine Rice 2 kg",
+   "price": 21,
+   "category": "Rice & grains",
+   "shape": "bag",
+   "color": "#EF476F",
+   "aisle": 2,
+   "half": "N",
+   "side": "W",
+   "bay": 3,
+   "shelf": 4,
+   "x": 16.5,
+   "y": 9.18,
+   "z": 1.41,
+   "stand": [
+    17.05,
+    9.18
+   ],
+   "label": "Aisle 2 · back half · bay 3 · shelf 4"
+  },
+  {
+   "id": "P020",
+   "ean": "2990000000200",
+   "name": "Brown Rice 1 kg",
+   "price": 12.75,
+   "category": "Rice & grains",
+   "shape": "bag",
+   "color": "#3A86FF",
+   "aisle": 2,
+   "half": "N",
+   "side": "E",
+   "bay": 3,
+   "shelf": 1,
+   "x": 18.5,
+   "y": 9.18,
+   "z": 0.27,
+   "stand": [
+    17.95,
+    9.18
+   ],
+   "label": "Aisle 2 · back half · bay 3 · shelf 1"
+  },
+  {
+   "id": "P021",
+   "ean": "2990000000217",
+   "name": "Sona Masoori Rice 5 kg",
+   "price": 39,
+   "category": "Rice & grains",
+   "shape": "bag",
+   "color": "#D62828",
+   "aisle": 2,
+   "half": "N",
+   "side": "W",
+   "bay": 4,
+   "shelf": 3,
+   "x": 16.5,
+   "y": 10.43,
+   "z": 1.03,
+   "stand": [
+    17.05,
+    10.43
+   ],
+   "label": "Aisle 2 · back half · bay 4 · shelf 3"
+  },
+  {
+   "id": "P022",
+   "ean": "2990000000224",
+   "name": "Bulgur Wheat 1 kg",
+   "price": 9.5,
+   "category": "Rice & grains",
+   "shape": "bag",
+   "color": "#FFD166",
+   "aisle": 2,
+   "half": "N",
+   "side": "E",
+   "bay": 4,
+   "shelf": 2,
+   "x": 18.5,
+   "y": 10.43,
+   "z": 0.65,
+   "stand": [
+    17.95,
+    10.43
+   ],
+   "label": "Aisle 2 · back half · bay 4 · shelf 2"
+  },
+  {
+   "id": "P023",
+   "ean": "2990000000231",
+   "name": "Quinoa 500 g",
+   "price": 19.25,
+   "category": "Rice & grains",
+   "shape": "bag",
+   "color": "#2A9D8F",
+   "aisle": 2,
+   "half": "N",
+   "side": "W",
+   "bay": 6,
+   "shelf": 4,
+   "x": 16.5,
+   "y": 12.93,
+   "z": 1.41,
+   "stand": [
+    17.05,
+    12.93
+   ],
+   "label": "Aisle 2 · back half · bay 6 · shelf 4"
+  },
+  {
+   "id": "P024",
+   "ean": "2990000000248",
+   "name": "Couscous 1 kg",
+   "price": 10.5,
+   "category": "Rice & grains",
+   "shape": "bag",
+   "color": "#FB5607",
+   "aisle": 2,
+   "half": "N",
+   "side": "E",
+   "bay": 6,
+   "shelf": 5,
+   "x": 18.5,
+   "y": 12.93,
+   "z": 1.7899999999999998,
+   "stand": [
+    17.95,
+    12.93
+   ],
+   "label": "Aisle 2 · back half · bay 6 · shelf 5"
+  },
+  {
+   "id": "P025",
+   "ean": "2990000000255",
+   "name": "Chakki Atta 5 kg",
+   "price": 27.5,
+   "category": "Flour & pulses",
+   "shape": "bag",
+   "color": "#D62828",
+   "aisle": 2,
+   "half": "S",
+   "side": "W",
+   "bay": 1,
+   "shelf": 3,
+   "x": 16.5,
+   "y": 17.43,
+   "z": 1.03,
+   "stand": [
+    17.05,
+    17.43
+   ],
+   "label": "Aisle 2 · front half · bay 1 · shelf 3"
+  },
+  {
+   "id": "P026",
+   "ean": "2990000000262",
+   "name": "Plain Flour 2 kg",
+   "price": 9.75,
+   "category": "Flour & pulses",
+   "shape": "bag",
+   "color": "#EF476F",
+   "aisle": 2,
+   "half": "S",
+   "side": "E",
+   "bay": 1,
+   "shelf": 2,
+   "x": 18.5,
+   "y": 17.43,
+   "z": 0.65,
+   "stand": [
+    17.95,
+    17.43
+   ],
+   "label": "Aisle 2 · front half · bay 1 · shelf 2"
+  },
+  {
+   "id": "P027",
+   "ean": "2990000000279",
+   "name": "Red Lentils 1 kg",
+   "price": 8.5,
+   "category": "Flour & pulses",
+   "shape": "bag",
+   "color": "#06D6A0",
+   "aisle": 2,
+   "half": "S",
+   "side": "W",
+   "bay": 3,
+   "shelf": 4,
+   "x": 16.5,
+   "y": 19.93,
+   "z": 1.41,
+   "stand": [
+    17.05,
+    19.93
+   ],
+   "label": "Aisle 2 · front half · bay 3 · shelf 4"
+  },
+  {
+   "id": "P028",
+   "ean": "2990000000286",
+   "name": "Chickpeas Dry 1 kg",
+   "price": 9.25,
+   "category": "Flour & pulses",
+   "shape": "bag",
+   "color": "#8338EC",
+   "aisle": 2,
+   "half": "S",
+   "side": "E",
+   "bay": 3,
+   "shelf": 1,
+   "x": 18.5,
+   "y": 19.93,
+   "z": 0.27,
+   "stand": [
+    17.95,
+    19.93
+   ],
+   "label": "Aisle 2 · front half · bay 3 · shelf 1"
+  },
+  {
+   "id": "P029",
+   "ean": "2990000000293",
+   "name": "Moong Dal 1 kg",
+   "price": 11,
+   "category": "Flour & pulses",
+   "shape": "bag",
+   "color": "#D62828",
+   "aisle": 2,
+   "half": "S",
+   "side": "W",
+   "bay": 4,
+   "shelf": 3,
+   "x": 16.5,
+   "y": 21.18,
+   "z": 1.03,
+   "stand": [
+    17.05,
+    21.18
+   ],
+   "label": "Aisle 2 · front half · bay 4 · shelf 3"
+  },
+  {
+   "id": "P030",
+   "ean": "2990000000309",
+   "name": "Toor Dal 1 kg",
+   "price": 12.5,
+   "category": "Flour & pulses",
+   "shape": "bag",
+   "color": "#D62828",
+   "aisle": 2,
+   "half": "S",
+   "side": "E",
+   "bay": 4,
+   "shelf": 2,
+   "x": 18.5,
+   "y": 21.18,
+   "z": 0.65,
+   "stand": [
+    17.95,
+    21.18
+   ],
+   "label": "Aisle 2 · front half · bay 4 · shelf 2"
+  },
+  {
+   "id": "P031",
+   "ean": "2990000000316",
+   "name": "Semolina 1 kg",
+   "price": 7.25,
+   "category": "Flour & pulses",
+   "shape": "bag",
+   "color": "#5E60CE",
+   "aisle": 2,
+   "half": "S",
+   "side": "W",
+   "bay": 6,
+   "shelf": 4,
+   "x": 16.5,
+   "y": 23.68,
+   "z": 1.41,
+   "stand": [
+    17.05,
+    23.68
+   ],
+   "label": "Aisle 2 · front half · bay 6 · shelf 4"
+  },
+  {
+   "id": "P032",
+   "ean": "2990000000323",
+   "name": "Corn Flour 400 g",
+   "price": 5.5,
+   "category": "Flour & pulses",
+   "shape": "bag",
+   "color": "#5E60CE",
+   "aisle": 2,
+   "half": "S",
+   "side": "E",
+   "bay": 6,
+   "shelf": 5,
+   "x": 18.5,
+   "y": 23.68,
+   "z": 1.7899999999999998,
+   "stand": [
+    17.95,
+    23.68
+   ],
+   "label": "Aisle 2 · front half · bay 6 · shelf 5"
+  },
+  {
+   "id": "P033",
+   "ean": "2990000000330",
+   "name": "Spaghetti 500 g",
+   "price": 5.75,
+   "category": "Pasta & noodles",
+   "shape": "box",
+   "color": "#7B2CBF",
+   "aisle": 3,
+   "half": "N",
+   "side": "W",
+   "bay": 1,
+   "shelf": 3,
+   "x": 19.9,
+   "y": 6.68,
+   "z": 1.03,
+   "stand": [
+    20.45,
+    6.68
+   ],
+   "label": "Aisle 3 · back half · bay 1 · shelf 3"
+  },
+  {
+   "id": "P034",
+   "ean": "2990000000347",
+   "name": "Penne Rigate 500 g",
+   "price": 5.75,
+   "category": "Pasta & noodles",
+   "shape": "box",
+   "color": "#8AB17D",
+   "aisle": 3,
+   "half": "N",
+   "side": "E",
+   "bay": 1,
+   "shelf": 2,
+   "x": 21.9,
+   "y": 6.68,
+   "z": 0.65,
+   "stand": [
+    21.35,
+    6.68
+   ],
+   "label": "Aisle 3 · back half · bay 1 · shelf 2"
+  },
+  {
+   "id": "P035",
+   "ean": "2990000000354",
+   "name": "Fusilli 500 g",
+   "price": 5.75,
+   "category": "Pasta & noodles",
+   "shape": "box",
+   "color": "#2A9D8F",
+   "aisle": 3,
+   "half": "N",
+   "side": "W",
+   "bay": 3,
+   "shelf": 4,
+   "x": 19.9,
+   "y": 9.18,
+   "z": 1.41,
+   "stand": [
+    20.45,
+    9.18
+   ],
+   "label": "Aisle 3 · back half · bay 3 · shelf 4"
+  },
+  {
+   "id": "P036",
+   "ean": "2990000000361",
+   "name": "Lasagne Sheets 500 g",
+   "price": 8.5,
+   "category": "Pasta & noodles",
+   "shape": "box",
+   "color": "#8AB17D",
+   "aisle": 3,
+   "half": "N",
+   "side": "E",
+   "bay": 3,
+   "shelf": 1,
+   "x": 21.9,
+   "y": 9.18,
+   "z": 0.27,
+   "stand": [
+    21.35,
+    9.18
+   ],
+   "label": "Aisle 3 · back half · bay 3 · shelf 1"
+  },
+  {
+   "id": "P037",
+   "ean": "2990000000378",
+   "name": "Egg Noodles 400 g",
+   "price": 7.25,
+   "category": "Pasta & noodles",
+   "shape": "box",
+   "color": "#FF7F51",
+   "aisle": 3,
+   "half": "N",
+   "side": "W",
+   "bay": 4,
+   "shelf": 3,
+   "x": 19.9,
+   "y": 10.43,
+   "z": 1.03,
+   "stand": [
+    20.45,
+    10.43
+   ],
+   "label": "Aisle 3 · back half · bay 4 · shelf 3"
+  },
+  {
+   "id": "P038",
+   "ean": "2990000000385",
+   "name": "Instant Noodles Chicken 5 pk",
+   "price": 6.5,
+   "category": "Pasta & noodles",
+   "shape": "box",
+   "color": "#8AB17D",
+   "aisle": 3,
+   "half": "N",
+   "side": "E",
+   "bay": 4,
+   "shelf": 2,
+   "x": 21.9,
+   "y": 10.43,
+   "z": 0.65,
+   "stand": [
+    21.35,
+    10.43
+   ],
+   "label": "Aisle 3 · back half · bay 4 · shelf 2"
+  },
+  {
+   "id": "P039",
+   "ean": "2990000000392",
+   "name": "Rice Vermicelli 400 g",
+   "price": 6.75,
+   "category": "Pasta & noodles",
+   "shape": "box",
+   "color": "#D62828",
+   "aisle": 3,
+   "half": "N",
+   "side": "W",
+   "bay": 6,
+   "shelf": 4,
+   "x": 19.9,
+   "y": 12.93,
+   "z": 1.41,
+   "stand": [
+    20.45,
+    12.93
+   ],
+   "label": "Aisle 3 · back half · bay 6 · shelf 4"
+  },
+  {
+   "id": "P040",
+   "ean": "2990000000408",
+   "name": "Macaroni 400 g",
+   "price": 4.75,
+   "category": "Pasta & noodles",
+   "shape": "box",
+   "color": "#8338EC",
+   "aisle": 3,
+   "half": "N",
+   "side": "E",
+   "bay": 6,
+   "shelf": 5,
+   "x": 21.9,
+   "y": 12.93,
+   "z": 1.7899999999999998,
+   "stand": [
+    21.35,
+    12.93
+   ],
+   "label": "Aisle 3 · back half · bay 6 · shelf 5"
+  },
+  {
+   "id": "P041",
+   "ean": "2990000000415",
+   "name": "Tomato Pasta Sauce 690 g",
+   "price": 13.5,
+   "category": "Sauces & world food",
+   "shape": "bottle",
+   "color": "#118AB2",
+   "aisle": 3,
+   "half": "S",
+   "side": "W",
+   "bay": 1,
+   "shelf": 3,
+   "x": 19.9,
+   "y": 17.43,
+   "z": 1.03,
+   "stand": [
+    20.45,
+    17.43
+   ],
+   "label": "Aisle 3 · front half · bay 1 · shelf 3"
+  },
+  {
+   "id": "P042",
+   "ean": "2990000000422",
+   "name": "Pesto Basil 190 g",
+   "price": 14.25,
+   "category": "Sauces & world food",
+   "shape": "bottle",
+   "color": "#7B2CBF",
+   "aisle": 3,
+   "half": "S",
+   "side": "E",
+   "bay": 1,
+   "shelf": 2,
+   "x": 21.9,
+   "y": 17.43,
+   "z": 0.65,
+   "stand": [
+    21.35,
+    17.43
+   ],
+   "label": "Aisle 3 · front half · bay 1 · shelf 2"
+  },
+  {
+   "id": "P043",
+   "ean": "2990000000439",
+   "name": "Soy Sauce 500 ml",
+   "price": 9.75,
+   "category": "Sauces & world food",
+   "shape": "bottle",
+   "color": "#F4A261",
+   "aisle": 3,
+   "half": "S",
+   "side": "W",
+   "bay": 2,
+   "shelf": 4,
+   "x": 19.9,
+   "y": 18.68,
+   "z": 1.41,
+   "stand": [
+    20.45,
+    18.68
+   ],
+   "label": "Aisle 3 · front half · bay 2 · shelf 4"
+  },
+  {
+   "id": "P044",
+   "ean": "2990000000446",
+   "name": "Sweet Chilli Sauce 300 ml",
+   "price": 8.5,
+   "category": "Sauces & world food",
+   "shape": "bottle",
+   "color": "#E9C46A",
+   "aisle": 3,
+   "half": "S",
+   "side": "E",
+   "bay": 2,
+   "shelf": 1,
+   "x": 21.9,
+   "y": 18.68,
+   "z": 0.27,
+   "stand": [
+    21.35,
+    18.68
+   ],
+   "label": "Aisle 3 · front half · bay 2 · shelf 1"
+  },
+  {
+   "id": "P045",
+   "ean": "2990000000453",
+   "name": "Coconut Milk 400 ml",
+   "price": 6.25,
+   "category": "Sauces & world food",
+   "shape": "bottle",
+   "color": "#8338EC",
+   "aisle": 3,
+   "half": "S",
+   "side": "W",
+   "bay": 4,
+   "shelf": 3,
+   "x": 19.9,
+   "y": 21.18,
+   "z": 1.03,
+   "stand": [
+    20.45,
+    21.18
+   ],
+   "label": "Aisle 3 · front half · bay 4 · shelf 3"
+  },
+  {
+   "id": "P046",
+   "ean": "2990000000460",
+   "name": "Curry Paste Green 200 g",
+   "price": 9,
+   "category": "Sauces & world food",
+   "shape": "bottle",
+   "color": "#FB5607",
+   "aisle": 3,
+   "half": "S",
+   "side": "E",
+   "bay": 4,
+   "shelf": 2,
+   "x": 21.9,
+   "y": 21.18,
+   "z": 0.65,
+   "stand": [
+    21.35,
+    21.18
+   ],
+   "label": "Aisle 3 · front half · bay 4 · shelf 2"
+  },
+  {
+   "id": "P047",
+   "ean": "2990000000477",
+   "name": "Tomato Ketchup 500 g",
+   "price": 7.75,
+   "category": "Sauces & world food",
+   "shape": "bottle",
+   "color": "#FF7F51",
+   "aisle": 3,
+   "half": "S",
+   "side": "W",
+   "bay": 5,
+   "shelf": 4,
+   "x": 19.9,
+   "y": 22.43,
+   "z": 1.41,
+   "stand": [
+    20.45,
+    22.43
+   ],
+   "label": "Aisle 3 · front half · bay 5 · shelf 4"
+  },
+  {
+   "id": "P048",
+   "ean": "2990000000484",
+   "name": "Mayonnaise 500 ml",
+   "price": 12.5,
+   "category": "Sauces & world food",
+   "shape": "bottle",
+   "color": "#264653",
+   "aisle": 3,
+   "half": "S",
+   "side": "E",
+   "bay": 5,
+   "shelf": 5,
+   "x": 21.9,
+   "y": 22.43,
+   "z": 1.7899999999999998,
+   "stand": [
+    21.35,
+    22.43
+   ],
+   "label": "Aisle 3 · front half · bay 5 · shelf 5"
+  },
+  {
+   "id": "P049",
+   "ean": "2990000000491",
+   "name": "Hummus Ready 300 g",
+   "price": 10.25,
+   "category": "Sauces & world food",
+   "shape": "bottle",
+   "color": "#D62828",
+   "aisle": 3,
+   "half": "S",
+   "side": "W",
+   "bay": 6,
+   "shelf": 1,
+   "x": 19.9,
+   "y": 23.68,
+   "z": 0.27,
+   "stand": [
+    20.45,
+    23.68
+   ],
+   "label": "Aisle 3 · front half · bay 6 · shelf 1"
+  },
+  {
+   "id": "P050",
+   "ean": "2990000000507",
+   "name": "Tuna Chunks in Water 185 g",
+   "price": 7.25,
+   "category": "Canned food",
+   "shape": "can",
+   "color": "#E63946",
+   "aisle": 4,
+   "half": "N",
+   "side": "W",
+   "bay": 1,
+   "shelf": 3,
+   "x": 23.3,
+   "y": 6.68,
+   "z": 1.03,
+   "stand": [
+    23.85,
+    6.68
+   ],
+   "label": "Aisle 4 · back half · bay 1 · shelf 3"
+  },
+  {
+   "id": "P051",
+   "ean": "2990000000514",
+   "name": "Sweet Corn 340 g",
+   "price": 4.5,
+   "category": "Canned food",
+   "shape": "can",
+   "color": "#5E60CE",
+   "aisle": 4,
+   "half": "N",
+   "side": "E",
+   "bay": 1,
+   "shelf": 2,
+   "x": 25.3,
+   "y": 6.68,
+   "z": 0.65,
+   "stand": [
+    24.75,
+    6.68
+   ],
+   "label": "Aisle 4 · back half · bay 1 · shelf 2"
+  },
+  {
+   "id": "P052",
+   "ean": "2990000000521",
+   "name": "Chickpeas 400 g",
+   "price": 3.75,
+   "category": "Canned food",
+   "shape": "can",
+   "color": "#5E60CE",
+   "aisle": 4,
+   "half": "N",
+   "side": "W",
+   "bay": 2,
+   "shelf": 4,
+   "x": 23.3,
+   "y": 7.93,
+   "z": 1.41,
+   "stand": [
+    23.85,
+    7.93
+   ],
+   "label": "Aisle 4 · back half · bay 2 · shelf 4"
+  },
+  {
+   "id": "P053",
+   "ean": "2990000000538",
+   "name": "Foul Medames 400 g",
+   "price": 3.5,
+   "category": "Canned food",
+   "shape": "can",
+   "color": "#06D6A0",
+   "aisle": 4,
+   "half": "N",
+   "side": "E",
+   "bay": 2,
+   "shelf": 1,
+   "x": 25.3,
+   "y": 7.93,
+   "z": 0.27,
+   "stand": [
+    24.75,
+    7.93
+   ],
+   "label": "Aisle 4 · back half · bay 2 · shelf 1"
+  },
+  {
+   "id": "P054",
+   "ean": "2990000000545",
+   "name": "Baked Beans 415 g",
+   "price": 4.25,
+   "category": "Canned food",
+   "shape": "can",
+   "color": "#D62828",
+   "aisle": 4,
+   "half": "N",
+   "side": "W",
+   "bay": 4,
+   "shelf": 3,
+   "x": 23.3,
+   "y": 10.43,
+   "z": 1.03,
+   "stand": [
+    23.85,
+    10.43
+   ],
+   "label": "Aisle 4 · back half · bay 4 · shelf 3"
+  },
+  {
+   "id": "P055",
+   "ean": "2990000000552",
+   "name": "Chopped Tomatoes 400 g",
+   "price": 3.95,
+   "category": "Canned food",
+   "shape": "can",
+   "color": "#FB5607",
+   "aisle": 4,
+   "half": "N",
+   "side": "E",
+   "bay": 4,
+   "shelf": 2,
+   "x": 25.3,
+   "y": 10.43,
+   "z": 0.65,
+   "stand": [
+    24.75,
+    10.43
+   ],
+   "label": "Aisle 4 · back half · bay 4 · shelf 2"
+  },
+  {
+   "id": "P056",
+   "ean": "2990000000569",
+   "name": "Red Kidney Beans 400 g",
+   "price": 3.75,
+   "category": "Canned food",
+   "shape": "can",
+   "color": "#2A9D8F",
+   "aisle": 4,
+   "half": "N",
+   "side": "W",
+   "bay": 5,
+   "shelf": 4,
+   "x": 23.3,
+   "y": 11.68,
+   "z": 1.41,
+   "stand": [
+    23.85,
+    11.68
+   ],
+   "label": "Aisle 4 · back half · bay 5 · shelf 4"
+  },
+  {
+   "id": "P057",
+   "ean": "2990000000576",
+   "name": "Sardines 125 g",
+   "price": 4.5,
+   "category": "Canned food",
+   "shape": "can",
+   "color": "#FF7F51",
+   "aisle": 4,
+   "half": "N",
+   "side": "E",
+   "bay": 5,
+   "shelf": 5,
+   "x": 25.3,
+   "y": 11.68,
+   "z": 1.7899999999999998,
+   "stand": [
+    24.75,
+    11.68
+   ],
+   "label": "Aisle 4 · back half · bay 5 · shelf 5"
+  },
+  {
+   "id": "P058",
+   "ean": "2990000000583",
+   "name": "Mushroom Slices 400 g",
+   "price": 5.25,
+   "category": "Canned food",
+   "shape": "can",
+   "color": "#8AB17D",
+   "aisle": 4,
+   "half": "N",
+   "side": "W",
+   "bay": 6,
+   "shelf": 1,
+   "x": 23.3,
+   "y": 12.93,
+   "z": 0.27,
+   "stand": [
+    23.85,
+    12.93
+   ],
+   "label": "Aisle 4 · back half · bay 6 · shelf 1"
+  },
+  {
+   "id": "P059",
+   "ean": "2990000000590",
+   "name": "Green Olives 450 g",
+   "price": 13.5,
+   "category": "Jars & pickles",
+   "shape": "jar",
+   "color": "#5E60CE",
+   "aisle": 4,
+   "half": "S",
+   "side": "W",
+   "bay": 1,
+   "shelf": 3,
+   "x": 23.3,
+   "y": 17.43,
+   "z": 1.03,
+   "stand": [
+    23.85,
+    17.43
+   ],
+   "label": "Aisle 4 · front half · bay 1 · shelf 3"
+  },
+  {
+   "id": "P060",
+   "ean": "2990000000606",
+   "name": "Black Olives 450 g",
+   "price": 13.5,
+   "category": "Jars & pickles",
+   "shape": "jar",
+   "color": "#FF7F51",
+   "aisle": 4,
+   "half": "S",
+   "side": "E",
+   "bay": 1,
+   "shelf": 2,
+   "x": 25.3,
+   "y": 17.43,
+   "z": 0.65,
+   "stand": [
+    24.75,
+    17.43
+   ],
+   "label": "Aisle 4 · front half · bay 1 · shelf 2"
+  },
+  {
+   "id": "P061",
+   "ean": "2990000000613",
+   "name": "Mango Pickle 400 g",
+   "price": 9.25,
+   "category": "Jars & pickles",
+   "shape": "jar",
+   "color": "#8AB17D",
+   "aisle": 4,
+   "half": "S",
+   "side": "W",
+   "bay": 3,
+   "shelf": 4,
+   "x": 23.3,
+   "y": 19.93,
+   "z": 1.41,
+   "stand": [
+    23.85,
+    19.93
+   ],
+   "label": "Aisle 4 · front half · bay 3 · shelf 4"
+  },
+  {
+   "id": "P062",
+   "ean": "2990000000620",
+   "name": "Lime Pickle 400 g",
+   "price": 9.25,
+   "category": "Jars & pickles",
+   "shape": "jar",
+   "color": "#FB5607",
+   "aisle": 4,
+   "half": "S",
+   "side": "E",
+   "bay": 3,
+   "shelf": 1,
+   "x": 25.3,
+   "y": 19.93,
+   "z": 0.27,
+   "stand": [
+    24.75,
+    19.93
+   ],
+   "label": "Aisle 4 · front half · bay 3 · shelf 1"
+  },
+  {
+   "id": "P063",
+   "ean": "2990000000637",
+   "name": "Pickled Cucumbers 650 g",
+   "price": 10.5,
+   "category": "Jars & pickles",
+   "shape": "jar",
+   "color": "#06D6A0",
+   "aisle": 4,
+   "half": "S",
+   "side": "W",
+   "bay": 4,
+   "shelf": 3,
+   "x": 23.3,
+   "y": 21.18,
+   "z": 1.03,
+   "stand": [
+    23.85,
+    21.18
+   ],
+   "label": "Aisle 4 · front half · bay 4 · shelf 3"
+  },
+  {
+   "id": "P064",
+   "ean": "2990000000644",
+   "name": "Artichoke Hearts 280 g",
+   "price": 16.75,
+   "category": "Jars & pickles",
+   "shape": "jar",
+   "color": "#E9C46A",
+   "aisle": 4,
+   "half": "S",
+   "side": "E",
+   "bay": 4,
+   "shelf": 2,
+   "x": 25.3,
+   "y": 21.18,
+   "z": 0.65,
+   "stand": [
+    24.75,
+    21.18
+   ],
+   "label": "Aisle 4 · front half · bay 4 · shelf 2"
+  },
+  {
+   "id": "P065",
+   "ean": "2990000000651",
+   "name": "Jalapeños 300 g",
+   "price": 9.5,
+   "category": "Jars & pickles",
+   "shape": "jar",
+   "color": "#D62828",
+   "aisle": 4,
+   "half": "S",
+   "side": "W",
+   "bay": 6,
+   "shelf": 4,
+   "x": 23.3,
+   "y": 23.68,
+   "z": 1.41,
+   "stand": [
+    23.85,
+    23.68
+   ],
+   "label": "Aisle 4 · front half · bay 6 · shelf 4"
+  },
+  {
+   "id": "P066",
+   "ean": "2990000000668",
+   "name": "Capers 100 g",
+   "price": 8.25,
+   "category": "Jars & pickles",
+   "shape": "jar",
+   "color": "#3A86FF",
+   "aisle": 4,
+   "half": "S",
+   "side": "E",
+   "bay": 6,
+   "shelf": 5,
+   "x": 25.3,
+   "y": 23.68,
+   "z": 1.7899999999999998,
+   "stand": [
+    24.75,
+    23.68
+   ],
+   "label": "Aisle 4 · front half · bay 6 · shelf 5"
+  },
+  {
+   "id": "P067",
+   "ean": "2990000000675",
+   "name": "Black Tea 100 bags",
+   "price": 14.5,
+   "category": "Tea & coffee",
+   "shape": "box",
+   "color": "#7B2CBF",
+   "aisle": 5,
+   "half": "N",
+   "side": "W",
+   "bay": 1,
+   "shelf": 3,
+   "x": 26.7,
+   "y": 6.68,
+   "z": 1.03,
+   "stand": [
+    27.25,
+    6.68
+   ],
+   "label": "Aisle 5 · back half · bay 1 · shelf 3"
+  },
+  {
+   "id": "P068",
+   "ean": "2990000000682",
+   "name": "Green Tea 50 bags",
+   "price": 16.25,
+   "category": "Tea & coffee",
+   "shape": "box",
+   "color": "#06D6A0",
+   "aisle": 5,
+   "half": "N",
+   "side": "E",
+   "bay": 1,
+   "shelf": 2,
+   "x": 28.7,
+   "y": 6.68,
+   "z": 0.65,
+   "stand": [
+    28.15,
+    6.68
+   ],
+   "label": "Aisle 5 · back half · bay 1 · shelf 2"
+  },
+  {
+   "id": "P069",
+   "ean": "2990000000699",
+   "name": "Karak Tea Mix 10 sachets",
+   "price": 12.75,
+   "category": "Tea & coffee",
+   "shape": "box",
+   "color": "#06D6A0",
+   "aisle": 5,
+   "half": "N",
+   "side": "W",
+   "bay": 3,
+   "shelf": 4,
+   "x": 26.7,
+   "y": 9.18,
+   "z": 1.41,
+   "stand": [
+    27.25,
+    9.18
+   ],
+   "label": "Aisle 5 · back half · bay 3 · shelf 4"
+  },
+  {
+   "id": "P070",
+   "ean": "2990000000705",
+   "name": "Arabic Coffee Cardamom 250 g",
+   "price": 32,
+   "category": "Tea & coffee",
+   "shape": "box",
+   "color": "#FB5607",
+   "aisle": 5,
+   "half": "N",
+   "side": "E",
+   "bay": 3,
+   "shelf": 1,
+   "x": 28.7,
+   "y": 9.18,
+   "z": 0.27,
+   "stand": [
+    28.15,
+    9.18
+   ],
+   "label": "Aisle 5 · back half · bay 3 · shelf 1"
+  },
+  {
+   "id": "P071",
+   "ean": "2990000000712",
+   "name": "Instant Coffee 200 g",
+   "price": 38.5,
+   "category": "Tea & coffee",
+   "shape": "box",
+   "color": "#FB5607",
+   "aisle": 5,
+   "half": "N",
+   "side": "W",
+   "bay": 4,
+   "shelf": 3,
+   "x": 26.7,
+   "y": 10.43,
+   "z": 1.03,
+   "stand": [
+    27.25,
+    10.43
+   ],
+   "label": "Aisle 5 · back half · bay 4 · shelf 3"
+  },
+  {
+   "id": "P072",
+   "ean": "2990000000729",
+   "name": "Ground Coffee Medium 250 g",
+   "price": 27.5,
+   "category": "Tea & coffee",
+   "shape": "box",
+   "color": "#EF476F",
+   "aisle": 5,
+   "half": "N",
+   "side": "E",
+   "bay": 4,
+   "shelf": 2,
+   "x": 28.7,
+   "y": 10.43,
+   "z": 0.65,
+   "stand": [
+    28.15,
+    10.43
+   ],
+   "label": "Aisle 5 · back half · bay 4 · shelf 2"
+  },
+  {
+   "id": "P073",
+   "ean": "2990000000736",
+   "name": "Coffee Capsules Intense 10 pk",
+   "price": 21,
+   "category": "Tea & coffee",
+   "shape": "box",
+   "color": "#D62828",
+   "aisle": 5,
+   "half": "N",
+   "side": "W",
+   "bay": 6,
+   "shelf": 4,
+   "x": 26.7,
+   "y": 12.93,
+   "z": 1.41,
+   "stand": [
+    27.25,
+    12.93
+   ],
+   "label": "Aisle 5 · back half · bay 6 · shelf 4"
+  },
+  {
+   "id": "P074",
+   "ean": "2990000000743",
+   "name": "Chamomile Tea 20 bags",
+   "price": 11.25,
+   "category": "Tea & coffee",
+   "shape": "box",
+   "color": "#FF7F51",
+   "aisle": 5,
+   "half": "N",
+   "side": "E",
+   "bay": 6,
+   "shelf": 5,
+   "x": 28.7,
+   "y": 12.93,
+   "z": 1.7899999999999998,
+   "stand": [
+    28.15,
+    12.93
+   ],
+   "label": "Aisle 5 · back half · bay 6 · shelf 5"
+  },
+  {
+   "id": "P075",
+   "ean": "2990000000750",
+   "name": "Hot Chocolate 400 g",
+   "price": 19.5,
+   "category": "Hot chocolate & creamers",
+   "shape": "jar",
+   "color": "#EF476F",
+   "aisle": 5,
+   "half": "S",
+   "side": "W",
+   "bay": 2,
+   "shelf": 3,
+   "x": 26.7,
+   "y": 18.68,
+   "z": 1.03,
+   "stand": [
+    27.25,
+    18.68
+   ],
+   "label": "Aisle 5 · front half · bay 2 · shelf 3"
+  },
+  {
+   "id": "P076",
+   "ean": "2990000000767",
+   "name": "Malted Drink 400 g",
+   "price": 17.25,
+   "category": "Hot chocolate & creamers",
+   "shape": "jar",
+   "color": "#E9C46A",
+   "aisle": 5,
+   "half": "S",
+   "side": "E",
+   "bay": 2,
+   "shelf": 2,
+   "x": 28.7,
+   "y": 18.68,
+   "z": 0.65,
+   "stand": [
+    28.15,
+    18.68
+   ],
+   "label": "Aisle 5 · front half · bay 2 · shelf 2"
+  },
+  {
+   "id": "P077",
+   "ean": "2990000000774",
+   "name": "Coffee Creamer 400 g",
+   "price": 15.75,
+   "category": "Hot chocolate & creamers",
+   "shape": "jar",
+   "color": "#8338EC",
+   "aisle": 5,
+   "half": "S",
+   "side": "W",
+   "bay": 4,
+   "shelf": 4,
+   "x": 26.7,
+   "y": 21.18,
+   "z": 1.41,
+   "stand": [
+    27.25,
+    21.18
+   ],
+   "label": "Aisle 5 · front half · bay 4 · shelf 4"
+  },
+  {
+   "id": "P078",
+   "ean": "2990000000781",
+   "name": "Milk Powder 900 g",
+   "price": 34.5,
+   "category": "Hot chocolate & creamers",
+   "shape": "jar",
+   "color": "#5E60CE",
+   "aisle": 5,
+   "half": "S",
+   "side": "E",
+   "bay": 4,
+   "shelf": 1,
+   "x": 28.7,
+   "y": 21.18,
+   "z": 0.27,
+   "stand": [
+    28.15,
+    21.18
+   ],
+   "label": "Aisle 5 · front half · bay 4 · shelf 1"
+  },
+  {
+   "id": "P079",
+   "ean": "2990000000798",
+   "name": "Cocoa Powder 250 g",
+   "price": 13.25,
+   "category": "Hot chocolate & creamers",
+   "shape": "jar",
+   "color": "#8AB17D",
+   "aisle": 5,
+   "half": "S",
+   "side": "W",
+   "bay": 6,
+   "shelf": 3,
+   "x": 26.7,
+   "y": 23.68,
+   "z": 1.03,
+   "stand": [
+    27.25,
+    23.68
+   ],
+   "label": "Aisle 5 · front half · bay 6 · shelf 3"
+  },
+  {
+   "id": "P080",
+   "ean": "2990000000804",
+   "name": "Condensed Milk 397 g",
+   "price": 6.75,
+   "category": "Hot chocolate & creamers",
+   "shape": "jar",
+   "color": "#FF7F51",
+   "aisle": 5,
+   "half": "S",
+   "side": "E",
+   "bay": 6,
+   "shelf": 2,
+   "x": 28.7,
+   "y": 23.68,
+   "z": 0.65,
+   "stand": [
+    28.15,
+    23.68
+   ],
+   "label": "Aisle 5 · front half · bay 6 · shelf 2"
+  },
+  {
+   "id": "P081",
+   "ean": "2990000000811",
+   "name": "Chocolate Digestives 300 g",
+   "price": 8.75,
+   "category": "Biscuits & sweets",
+   "shape": "box",
+   "color": "#FFD166",
+   "aisle": 6,
+   "half": "N",
+   "side": "W",
+   "bay": 1,
+   "shelf": 3,
+   "x": 30.1,
+   "y": 6.68,
+   "z": 1.03,
+   "stand": [
+    30.65,
+    6.68
+   ],
+   "label": "Aisle 6 · back half · bay 1 · shelf 3"
+  },
+  {
+   "id": "P082",
+   "ean": "2990000000828",
+   "name": "Butter Cookies Tin 454 g",
+   "price": 24,
+   "category": "Biscuits & sweets",
+   "shape": "box",
+   "color": "#7B2CBF",
+   "aisle": 6,
+   "half": "N",
+   "side": "E",
+   "bay": 1,
+   "shelf": 2,
+   "x": 32.1,
+   "y": 6.68,
+   "z": 0.65,
+   "stand": [
+    31.55,
+    6.68
+   ],
+   "label": "Aisle 6 · back half · bay 1 · shelf 2"
+  },
+  {
+   "id": "P083",
+   "ean": "2990000000835",
+   "name": "Cream Crackers 300 g",
+   "price": 6.25,
+   "category": "Biscuits & sweets",
+   "shape": "box",
+   "color": "#F4A261",
+   "aisle": 6,
+   "half": "N",
+   "side": "W",
+   "bay": 3,
+   "shelf": 4,
+   "x": 30.1,
+   "y": 9.18,
+   "z": 1.41,
+   "stand": [
+    30.65,
+    9.18
+   ],
+   "label": "Aisle 6 · back half · bay 3 · shelf 4"
+  },
+  {
+   "id": "P084",
+   "ean": "2990000000842",
+   "name": "Wafer Rolls 200 g",
+   "price": 7.5,
+   "category": "Biscuits & sweets",
+   "shape": "box",
+   "color": "#FFD166",
+   "aisle": 6,
+   "half": "N",
+   "side": "E",
+   "bay": 3,
+   "shelf": 1,
+   "x": 32.1,
+   "y": 9.18,
+   "z": 0.27,
+   "stand": [
+    31.55,
+    9.18
+   ],
+   "label": "Aisle 6 · back half · bay 3 · shelf 1"
+  },
+  {
+   "id": "P085",
+   "ean": "2990000000859",
+   "name": "Milk Chocolate Bar 100 g",
+   "price": 6.5,
+   "category": "Biscuits & sweets",
+   "shape": "box",
+   "color": "#F4A261",
+   "aisle": 6,
+   "half": "N",
+   "side": "W",
+   "bay": 4,
+   "shelf": 3,
+   "x": 30.1,
+   "y": 10.43,
+   "z": 1.03,
+   "stand": [
+    30.65,
+    10.43
+   ],
+   "label": "Aisle 6 · back half · bay 4 · shelf 3"
+  },
+  {
+   "id": "P086",
+   "ean": "2990000000866",
+   "name": "Dates Maamoul 12 pk",
+   "price": 14.25,
+   "category": "Biscuits & sweets",
+   "shape": "box",
+   "color": "#FF7F51",
+   "aisle": 6,
+   "half": "N",
+   "side": "E",
+   "bay": 4,
+   "shelf": 2,
+   "x": 32.1,
+   "y": 10.43,
+   "z": 0.65,
+   "stand": [
+    31.55,
+    10.43
+   ],
+   "label": "Aisle 6 · back half · bay 4 · shelf 2"
+  },
+  {
+   "id": "P087",
+   "ean": "2990000000873",
+   "name": "Gummy Bears 200 g",
+   "price": 7.75,
+   "category": "Biscuits & sweets",
+   "shape": "box",
+   "color": "#2A9D8F",
+   "aisle": 6,
+   "half": "N",
+   "side": "W",
+   "bay": 6,
+   "shelf": 4,
+   "x": 30.1,
+   "y": 12.93,
+   "z": 1.41,
+   "stand": [
+    30.65,
+    12.93
+   ],
+   "label": "Aisle 6 · back half · bay 6 · shelf 4"
+  },
+  {
+   "id": "P088",
+   "ean": "2990000000880",
+   "name": "Dark Chocolate 70% 100 g",
+   "price": 9.25,
+   "category": "Biscuits & sweets",
+   "shape": "box",
+   "color": "#F4A261",
+   "aisle": 6,
+   "half": "N",
+   "side": "E",
+   "bay": 6,
+   "shelf": 5,
+   "x": 32.1,
+   "y": 12.93,
+   "z": 1.7899999999999998,
+   "stand": [
+    31.55,
+    12.93
+   ],
+   "label": "Aisle 6 · back half · bay 6 · shelf 5"
+  },
+  {
+   "id": "P089",
+   "ean": "2990000000897",
+   "name": "Potato Chips Salted 150 g",
+   "price": 8.5,
+   "category": "Chips & snacks",
+   "shape": "bag",
+   "color": "#457B9D",
+   "aisle": 6,
+   "half": "S",
+   "side": "W",
+   "bay": 1,
+   "shelf": 3,
+   "x": 30.1,
+   "y": 17.43,
+   "z": 1.03,
+   "stand": [
+    30.65,
+    17.43
+   ],
+   "label": "Aisle 6 · front half · bay 1 · shelf 3"
+  },
+  {
+   "id": "P090",
+   "ean": "2990000000903",
+   "name": "Potato Chips Chilli 150 g",
+   "price": 8.5,
+   "category": "Chips & snacks",
+   "shape": "bag",
+   "color": "#264653",
+   "aisle": 6,
+   "half": "S",
+   "side": "E",
+   "bay": 1,
+   "shelf": 2,
+   "x": 32.1,
+   "y": 17.43,
+   "z": 0.65,
+   "stand": [
+    31.55,
+    17.43
+   ],
+   "label": "Aisle 6 · front half · bay 1 · shelf 2"
+  },
+  {
+   "id": "P091",
+   "ean": "2990000000910",
+   "name": "Tortilla Chips 200 g",
+   "price": 9.25,
+   "category": "Chips & snacks",
+   "shape": "bag",
+   "color": "#06D6A0",
+   "aisle": 6,
+   "half": "S",
+   "side": "W",
+   "bay": 3,
+   "shelf": 4,
+   "x": 30.1,
+   "y": 19.93,
+   "z": 1.41,
+   "stand": [
+    30.65,
+    19.93
+   ],
+   "label": "Aisle 6 · front half · bay 3 · shelf 4"
+  },
+  {
+   "id": "P092",
+   "ean": "2990000000927",
+   "name": "Salted Peanuts 300 g",
+   "price": 10.75,
+   "category": "Chips & snacks",
+   "shape": "bag",
+   "color": "#2A9D8F",
+   "aisle": 6,
+   "half": "S",
+   "side": "E",
+   "bay": 3,
+   "shelf": 1,
+   "x": 32.1,
+   "y": 19.93,
+   "z": 0.27,
+   "stand": [
+    31.55,
+    19.93
+   ],
+   "label": "Aisle 6 · front half · bay 3 · shelf 1"
+  },
+  {
+   "id": "P093",
+   "ean": "2990000000934",
+   "name": "Mixed Nuts 400 g",
+   "price": 29.5,
+   "category": "Chips & snacks",
+   "shape": "bag",
+   "color": "#3A86FF",
+   "aisle": 6,
+   "half": "S",
+   "side": "W",
+   "bay": 4,
+   "shelf": 3,
+   "x": 30.1,
+   "y": 21.18,
+   "z": 1.03,
+   "stand": [
+    30.65,
+    21.18
+   ],
+   "label": "Aisle 6 · front half · bay 4 · shelf 3"
+  },
+  {
+   "id": "P094",
+   "ean": "2990000000941",
+   "name": "Popcorn Butter 3 pk",
+   "price": 7.25,
+   "category": "Chips & snacks",
+   "shape": "bag",
+   "color": "#8338EC",
+   "aisle": 6,
+   "half": "S",
+   "side": "E",
+   "bay": 4,
+   "shelf": 2,
+   "x": 32.1,
+   "y": 21.18,
+   "z": 0.65,
+   "stand": [
+    31.55,
+    21.18
+   ],
+   "label": "Aisle 6 · front half · bay 4 · shelf 2"
+  },
+  {
+   "id": "P095",
+   "ean": "2990000000958",
+   "name": "Pretzels 175 g",
+   "price": 6.75,
+   "category": "Chips & snacks",
+   "shape": "bag",
+   "color": "#2A9D8F",
+   "aisle": 6,
+   "half": "S",
+   "side": "W",
+   "bay": 6,
+   "shelf": 4,
+   "x": 30.1,
+   "y": 23.68,
+   "z": 1.41,
+   "stand": [
+    30.65,
+    23.68
+   ],
+   "label": "Aisle 6 · front half · bay 6 · shelf 4"
+  },
+  {
+   "id": "P096",
+   "ean": "2990000000965",
+   "name": "Roasted Pistachios 250 g",
+   "price": 27,
+   "category": "Chips & snacks",
+   "shape": "bag",
+   "color": "#D62828",
+   "aisle": 6,
+   "half": "S",
+   "side": "E",
+   "bay": 6,
+   "shelf": 5,
+   "x": 32.1,
+   "y": 23.68,
+   "z": 1.7899999999999998,
+   "stand": [
+    31.55,
+    23.68
+   ],
+   "label": "Aisle 6 · front half · bay 6 · shelf 5"
+  },
+  {
+   "id": "P097",
+   "ean": "2990000000972",
+   "name": "Baking Powder 100 g",
+   "price": 4.25,
+   "category": "Baking & desserts",
+   "shape": "box",
+   "color": "#7B2CBF",
+   "aisle": 7,
+   "half": "N",
+   "side": "W",
+   "bay": 1,
+   "shelf": 3,
+   "x": 33.5,
+   "y": 6.68,
+   "z": 1.03,
+   "stand": [
+    34.05,
+    6.68
+   ],
+   "label": "Aisle 7 · back half · bay 1 · shelf 3"
+  },
+  {
+   "id": "P098",
+   "ean": "2990000000989",
+   "name": "Vanilla Essence 50 ml",
+   "price": 5.5,
+   "category": "Baking & desserts",
+   "shape": "box",
+   "color": "#D62828",
+   "aisle": 7,
+   "half": "N",
+   "side": "E",
+   "bay": 1,
+   "shelf": 2,
+   "x": 35.5,
+   "y": 6.68,
+   "z": 0.65,
+   "stand": [
+    34.95,
+    6.68
+   ],
+   "label": "Aisle 7 · back half · bay 1 · shelf 2"
+  },
+  {
+   "id": "P099",
+   "ean": "2990000000996",
+   "name": "Chocolate Cake Mix 500 g",
+   "price": 12.75,
+   "category": "Baking & desserts",
+   "shape": "box",
+   "color": "#7B2CBF",
+   "aisle": 7,
+   "half": "N",
+   "side": "W",
+   "bay": 3,
+   "shelf": 4,
+   "x": 33.5,
+   "y": 9.18,
+   "z": 1.41,
+   "stand": [
+    34.05,
+    9.18
+   ],
+   "label": "Aisle 7 · back half · bay 3 · shelf 4"
+  },
+  {
+   "id": "P100",
+   "ean": "2990000001009",
+   "name": "Icing Sugar 500 g",
+   "price": 6.5,
+   "category": "Baking & desserts",
+   "shape": "box",
+   "color": "#D62828",
+   "aisle": 7,
+   "half": "N",
+   "side": "E",
+   "bay": 3,
+   "shelf": 1,
+   "x": 35.5,
+   "y": 9.18,
+   "z": 0.27,
+   "stand": [
+    34.95,
+    9.18
+   ],
+   "label": "Aisle 7 · back half · bay 3 · shelf 1"
+  },
+  {
+   "id": "P101",
+   "ean": "2990000001016",
+   "name": "White Sugar 2 kg",
+   "price": 9.75,
+   "category": "Baking & desserts",
+   "shape": "box",
+   "color": "#118AB2",
+   "aisle": 7,
+   "half": "N",
+   "side": "W",
+   "bay": 4,
+   "shelf": 3,
+   "x": 33.5,
+   "y": 10.43,
+   "z": 1.03,
+   "stand": [
+    34.05,
+    10.43
+   ],
+   "label": "Aisle 7 · back half · bay 4 · shelf 3"
+  },
+  {
+   "id": "P102",
+   "ean": "2990000001023",
+   "name": "Brown Sugar 1 kg",
+   "price": 7.5,
+   "category": "Baking & desserts",
+   "shape": "box",
+   "color": "#E9C46A",
+   "aisle": 7,
+   "half": "N",
+   "side": "E",
+   "bay": 4,
+   "shelf": 2,
+   "x": 35.5,
+   "y": 10.43,
+   "z": 0.65,
+   "stand": [
+    34.95,
+    10.43
+   ],
+   "label": "Aisle 7 · back half · bay 4 · shelf 2"
+  },
+  {
+   "id": "P103",
+   "ean": "2990000001030",
+   "name": "Custard Powder 300 g",
+   "price": 8.25,
+   "category": "Baking & desserts",
+   "shape": "box",
+   "color": "#E63946",
+   "aisle": 7,
+   "half": "N",
+   "side": "W",
+   "bay": 6,
+   "shelf": 4,
+   "x": 33.5,
+   "y": 12.93,
+   "z": 1.41,
+   "stand": [
+    34.05,
+    12.93
+   ],
+   "label": "Aisle 7 · back half · bay 6 · shelf 4"
+  },
+  {
+   "id": "P104",
+   "ean": "2990000001047",
+   "name": "Jelly Strawberry 85 g",
+   "price": 2.75,
+   "category": "Baking & desserts",
+   "shape": "box",
+   "color": "#E9C46A",
+   "aisle": 7,
+   "half": "N",
+   "side": "E",
+   "bay": 6,
+   "shelf": 5,
+   "x": 35.5,
+   "y": 12.93,
+   "z": 1.7899999999999998,
+   "stand": [
+    34.95,
+    12.93
+   ],
+   "label": "Aisle 7 · back half · bay 6 · shelf 5"
+  },
+  {
+   "id": "P105",
+   "ean": "2990000001054",
+   "name": "Sunflower Oil 1.8 L",
+   "price": 19.5,
+   "category": "Spices & oils",
+   "shape": "bottle",
+   "color": "#F4A261",
+   "aisle": 7,
+   "half": "S",
+   "side": "W",
+   "bay": 1,
+   "shelf": 3,
+   "x": 33.5,
+   "y": 17.43,
+   "z": 1.03,
+   "stand": [
+    34.05,
+    17.43
+   ],
+   "label": "Aisle 7 · front half · bay 1 · shelf 3"
+  },
+  {
+   "id": "P106",
+   "ean": "2990000001061",
+   "name": "Olive Oil Extra Virgin 1 L",
+   "price": 42,
+   "category": "Spices & oils",
+   "shape": "bottle",
+   "color": "#E63946",
+   "aisle": 7,
+   "half": "S",
+   "side": "E",
+   "bay": 1,
+   "shelf": 2,
+   "x": 35.5,
+   "y": 17.43,
+   "z": 0.65,
+   "stand": [
+    34.95,
+    17.43
+   ],
+   "label": "Aisle 7 · front half · bay 1 · shelf 2"
+  },
+  {
+   "id": "P107",
+   "ean": "2990000001078",
+   "name": "Ghee 800 g",
+   "price": 36.5,
+   "category": "Spices & oils",
+   "shape": "bottle",
+   "color": "#06D6A0",
+   "aisle": 7,
+   "half": "S",
+   "side": "W",
+   "bay": 2,
+   "shelf": 4,
+   "x": 33.5,
+   "y": 18.68,
+   "z": 1.41,
+   "stand": [
+    34.05,
+    18.68
+   ],
+   "label": "Aisle 7 · front half · bay 2 · shelf 4"
+  },
+  {
+   "id": "P108",
+   "ean": "2990000001085",
+   "name": "Turmeric Powder 200 g",
+   "price": 6.75,
+   "category": "Spices & oils",
+   "shape": "bottle",
+   "color": "#E9C46A",
+   "aisle": 7,
+   "half": "S",
+   "side": "E",
+   "bay": 2,
+   "shelf": 1,
+   "x": 35.5,
+   "y": 18.68,
+   "z": 0.27,
+   "stand": [
+    34.95,
+    18.68
+   ],
+   "label": "Aisle 7 · front half · bay 2 · shelf 1"
+  },
+  {
+   "id": "P109",
+   "ean": "2990000001092",
+   "name": "Chilli Powder 200 g",
+   "price": 7.25,
+   "category": "Spices & oils",
+   "shape": "bottle",
+   "color": "#118AB2",
+   "aisle": 7,
+   "half": "S",
+   "side": "W",
+   "bay": 4,
+   "shelf": 3,
+   "x": 33.5,
+   "y": 21.18,
+   "z": 1.03,
+   "stand": [
+    34.05,
+    21.18
+   ],
+   "label": "Aisle 7 · front half · bay 4 · shelf 3"
+  },
+  {
+   "id": "P110",
+   "ean": "2990000001108",
+   "name": "Garam Masala 100 g",
+   "price": 6.5,
+   "category": "Spices & oils",
+   "shape": "bottle",
+   "color": "#3A86FF",
+   "aisle": 7,
+   "half": "S",
+   "side": "E",
+   "bay": 4,
+   "shelf": 2,
+   "x": 35.5,
+   "y": 21.18,
+   "z": 0.65,
+   "stand": [
+    34.95,
+    21.18
+   ],
+   "label": "Aisle 7 · front half · bay 4 · shelf 2"
+  },
+  {
+   "id": "P111",
+   "ean": "2990000001115",
+   "name": "Cumin Seeds 200 g",
+   "price": 8.25,
+   "category": "Spices & oils",
+   "shape": "bottle",
+   "color": "#EF476F",
+   "aisle": 7,
+   "half": "S",
+   "side": "W",
+   "bay": 5,
+   "shelf": 4,
+   "x": 33.5,
+   "y": 22.43,
+   "z": 1.41,
+   "stand": [
+    34.05,
+    22.43
+   ],
+   "label": "Aisle 7 · front half · bay 5 · shelf 4"
+  },
+  {
+   "id": "P112",
+   "ean": "2990000001122",
+   "name": "Za'atar 250 g",
+   "price": 11.5,
+   "category": "Spices & oils",
+   "shape": "bottle",
+   "color": "#E9C46A",
+   "aisle": 7,
+   "half": "S",
+   "side": "E",
+   "bay": 5,
+   "shelf": 5,
+   "x": 35.5,
+   "y": 22.43,
+   "z": 1.7899999999999998,
+   "stand": [
+    34.95,
+    22.43
+   ],
+   "label": "Aisle 7 · front half · bay 5 · shelf 5"
+  },
+  {
+   "id": "P113",
+   "ean": "2990000001139",
+   "name": "Black Pepper Ground 100 g",
+   "price": 8.75,
+   "category": "Spices & oils",
+   "shape": "bottle",
+   "color": "#7B2CBF",
+   "aisle": 7,
+   "half": "S",
+   "side": "W",
+   "bay": 6,
+   "shelf": 1,
+   "x": 33.5,
+   "y": 23.68,
+   "z": 0.27,
+   "stand": [
+    34.05,
+    23.68
+   ],
+   "label": "Aisle 7 · front half · bay 6 · shelf 1"
+  },
+  {
+   "id": "P114",
+   "ean": "2990000001146",
+   "name": "Mineral Water 1.5 L × 6",
+   "price": 9.5,
+   "category": "Water & juices",
+   "shape": "bottle",
+   "color": "#E9C46A",
+   "aisle": 8,
+   "half": "N",
+   "side": "W",
+   "bay": 1,
+   "shelf": 3,
+   "x": 36.9,
+   "y": 6.68,
+   "z": 1.03,
+   "stand": [
+    37.45,
+    6.68
+   ],
+   "label": "Aisle 8 · back half · bay 1 · shelf 3"
+  },
+  {
+   "id": "P115",
+   "ean": "2990000001153",
+   "name": "Mineral Water 500 ml × 12",
+   "price": 8.75,
+   "category": "Water & juices",
+   "shape": "bottle",
+   "color": "#5E60CE",
+   "aisle": 8,
+   "half": "N",
+   "side": "E",
+   "bay": 1,
+   "shelf": 2,
+   "x": 38.9,
+   "y": 6.68,
+   "z": 0.65,
+   "stand": [
+    38.35,
+    6.68
+   ],
+   "label": "Aisle 8 · back half · bay 1 · shelf 2"
+  },
+  {
+   "id": "P116",
+   "ean": "2990000001160",
+   "name": "Sparkling Water 750 ml",
+   "price": 6.25,
+   "category": "Water & juices",
+   "shape": "bottle",
+   "color": "#D62828",
+   "aisle": 8,
+   "half": "N",
+   "side": "W",
+   "bay": 3,
+   "shelf": 4,
+   "x": 36.9,
+   "y": 9.18,
+   "z": 1.41,
+   "stand": [
+    37.45,
+    9.18
+   ],
+   "label": "Aisle 8 · back half · bay 3 · shelf 4"
+  },
+  {
+   "id": "P117",
+   "ean": "2990000001177",
+   "name": "Orange Juice 1 L",
+   "price": 8.5,
+   "category": "Water & juices",
+   "shape": "bottle",
+   "color": "#2A9D8F",
+   "aisle": 8,
+   "half": "N",
+   "side": "E",
+   "bay": 3,
+   "shelf": 1,
+   "x": 38.9,
+   "y": 9.18,
+   "z": 0.27,
+   "stand": [
+    38.35,
+    9.18
+   ],
+   "label": "Aisle 8 · back half · bay 3 · shelf 1"
+  },
+  {
+   "id": "P118",
+   "ean": "2990000001184",
+   "name": "Mango Nectar 1 L",
+   "price": 7.75,
+   "category": "Water & juices",
+   "shape": "bottle",
+   "color": "#3A86FF",
+   "aisle": 8,
+   "half": "N",
+   "side": "W",
+   "bay": 4,
+   "shelf": 3,
+   "x": 36.9,
+   "y": 10.43,
+   "z": 1.03,
+   "stand": [
+    37.45,
+    10.43
+   ],
+   "label": "Aisle 8 · back half · bay 4 · shelf 3"
+  },
+  {
+   "id": "P119",
+   "ean": "2990000001191",
+   "name": "Apple Juice 1 L",
+   "price": 8.25,
+   "category": "Water & juices",
+   "shape": "bottle",
+   "color": "#E63946",
+   "aisle": 8,
+   "half": "N",
+   "side": "E",
+   "bay": 4,
+   "shelf": 2,
+   "x": 38.9,
+   "y": 10.43,
+   "z": 0.65,
+   "stand": [
+    38.35,
+    10.43
+   ],
+   "label": "Aisle 8 · back half · bay 4 · shelf 2"
+  },
+  {
+   "id": "P120",
+   "ean": "2990000001207",
+   "name": "Laban Up 1 L",
+   "price": 6.5,
+   "category": "Water & juices",
+   "shape": "bottle",
+   "color": "#D62828",
+   "aisle": 8,
+   "half": "N",
+   "side": "W",
+   "bay": 6,
+   "shelf": 4,
+   "x": 36.9,
+   "y": 12.93,
+   "z": 1.41,
+   "stand": [
+    37.45,
+    12.93
+   ],
+   "label": "Aisle 8 · back half · bay 6 · shelf 4"
+  },
+  {
+   "id": "P121",
+   "ean": "2990000001214",
+   "name": "Coconut Water 330 ml",
+   "price": 7.25,
+   "category": "Water & juices",
+   "shape": "bottle",
+   "color": "#06D6A0",
+   "aisle": 8,
+   "half": "N",
+   "side": "E",
+   "bay": 6,
+   "shelf": 5,
+   "x": 38.9,
+   "y": 12.93,
+   "z": 1.7899999999999998,
+   "stand": [
+    38.35,
+    12.93
+   ],
+   "label": "Aisle 8 · back half · bay 6 · shelf 5"
+  },
+  {
+   "id": "P122",
+   "ean": "2990000001221",
+   "name": "Cola 330 ml × 6",
+   "price": 13.5,
+   "category": "Soft drinks",
+   "shape": "can",
+   "color": "#D62828",
+   "aisle": 8,
+   "half": "S",
+   "side": "W",
+   "bay": 1,
+   "shelf": 3,
+   "x": 36.9,
+   "y": 17.43,
+   "z": 1.03,
+   "stand": [
+    37.45,
+    17.43
+   ],
+   "label": "Aisle 8 · front half · bay 1 · shelf 3"
+  },
+  {
+   "id": "P123",
+   "ean": "2990000001238",
+   "name": "Cola Zero 330 ml × 6",
+   "price": 13.5,
+   "category": "Soft drinks",
+   "shape": "can",
+   "color": "#E63946",
+   "aisle": 8,
+   "half": "S",
+   "side": "E",
+   "bay": 1,
+   "shelf": 2,
+   "x": 38.9,
+   "y": 17.43,
+   "z": 0.65,
+   "stand": [
+    38.35,
+    17.43
+   ],
+   "label": "Aisle 8 · front half · bay 1 · shelf 2"
+  },
+  {
+   "id": "P124",
+   "ean": "2990000001245",
+   "name": "Lemon Lime Soda 330 ml × 6",
+   "price": 12.75,
+   "category": "Soft drinks",
+   "shape": "can",
+   "color": "#D62828",
+   "aisle": 8,
+   "half": "S",
+   "side": "W",
+   "bay": 3,
+   "shelf": 4,
+   "x": 36.9,
+   "y": 19.93,
+   "z": 1.41,
+   "stand": [
+    37.45,
+    19.93
+   ],
+   "label": "Aisle 8 · front half · bay 3 · shelf 4"
+  },
+  {
+   "id": "P125",
+   "ean": "2990000001252",
+   "name": "Orange Soda 330 ml × 6",
+   "price": 12.75,
+   "category": "Soft drinks",
+   "shape": "can",
+   "color": "#264653",
+   "aisle": 8,
+   "half": "S",
+   "side": "E",
+   "bay": 3,
+   "shelf": 1,
+   "x": 38.9,
+   "y": 19.93,
+   "z": 0.27,
+   "stand": [
+    38.35,
+    19.93
+   ],
+   "label": "Aisle 8 · front half · bay 3 · shelf 1"
+  },
+  {
+   "id": "P126",
+   "ean": "2990000001269",
+   "name": "Energy Drink 250 ml",
+   "price": 7.5,
+   "category": "Soft drinks",
+   "shape": "can",
+   "color": "#457B9D",
+   "aisle": 8,
+   "half": "S",
+   "side": "W",
+   "bay": 4,
+   "shelf": 3,
+   "x": 36.9,
+   "y": 21.18,
+   "z": 1.03,
+   "stand": [
+    37.45,
+    21.18
+   ],
+   "label": "Aisle 8 · front half · bay 4 · shelf 3"
+  },
+  {
+   "id": "P127",
+   "ean": "2990000001276",
+   "name": "Iced Tea Peach 1.5 L",
+   "price": 8.25,
+   "category": "Soft drinks",
+   "shape": "can",
+   "color": "#8338EC",
+   "aisle": 8,
+   "half": "S",
+   "side": "E",
+   "bay": 4,
+   "shelf": 2,
+   "x": 38.9,
+   "y": 21.18,
+   "z": 0.65,
+   "stand": [
+    38.35,
+    21.18
+   ],
+   "label": "Aisle 8 · front half · bay 4 · shelf 2"
+  },
+  {
+   "id": "P128",
+   "ean": "2990000001283",
+   "name": "Ginger Ale 330 ml",
+   "price": 4.25,
+   "category": "Soft drinks",
+   "shape": "can",
+   "color": "#EF476F",
+   "aisle": 8,
+   "half": "S",
+   "side": "W",
+   "bay": 6,
+   "shelf": 4,
+   "x": 36.9,
+   "y": 23.68,
+   "z": 1.41,
+   "stand": [
+    37.45,
+    23.68
+   ],
+   "label": "Aisle 8 · front half · bay 6 · shelf 4"
+  },
+  {
+   "id": "P129",
+   "ean": "2990000001290",
+   "name": "Dishwashing Liquid 1 L",
+   "price": 9.75,
+   "category": "Household cleaning",
+   "shape": "bottle",
+   "color": "#E9C46A",
+   "aisle": 9,
+   "half": "N",
+   "side": "W",
+   "bay": 1,
+   "shelf": 3,
+   "x": 40.3,
+   "y": 6.68,
+   "z": 1.03,
+   "stand": [
+    40.85,
+    6.68
+   ],
+   "label": "Aisle 9 · back half · bay 1 · shelf 3"
+  },
+  {
+   "id": "P130",
+   "ean": "2990000001306",
+   "name": "Multi-surface Cleaner 750 ml",
+   "price": 11.5,
+   "category": "Household cleaning",
+   "shape": "bottle",
+   "color": "#E9C46A",
+   "aisle": 9,
+   "half": "N",
+   "side": "E",
+   "bay": 1,
+   "shelf": 2,
+   "x": 42.3,
+   "y": 6.68,
+   "z": 0.65,
+   "stand": [
+    41.75,
+    6.68
+   ],
+   "label": "Aisle 9 · back half · bay 1 · shelf 2"
+  },
+  {
+   "id": "P131",
+   "ean": "2990000001313",
+   "name": "Bleach 2 L",
+   "price": 8.25,
+   "category": "Household cleaning",
+   "shape": "bottle",
+   "color": "#264653",
+   "aisle": 9,
+   "half": "N",
+   "side": "W",
+   "bay": 3,
+   "shelf": 4,
+   "x": 40.3,
+   "y": 9.18,
+   "z": 1.41,
+   "stand": [
+    40.85,
+    9.18
+   ],
+   "label": "Aisle 9 · back half · bay 3 · shelf 4"
+  },
+  {
+   "id": "P132",
+   "ean": "2990000001320",
+   "name": "Glass Cleaner 500 ml",
+   "price": 9.25,
+   "category": "Household cleaning",
+   "shape": "bottle",
+   "color": "#8338EC",
+   "aisle": 9,
+   "half": "N",
+   "side": "E",
+   "bay": 3,
+   "shelf": 1,
+   "x": 42.3,
+   "y": 9.18,
+   "z": 0.27,
+   "stand": [
+    41.75,
+    9.18
+   ],
+   "label": "Aisle 9 · back half · bay 3 · shelf 1"
+  },
+  {
+   "id": "P133",
+   "ean": "2990000001337",
+   "name": "Floor Cleaner Lavender 1.5 L",
+   "price": 13.75,
+   "category": "Household cleaning",
+   "shape": "bottle",
+   "color": "#E63946",
+   "aisle": 9,
+   "half": "N",
+   "side": "W",
+   "bay": 4,
+   "shelf": 3,
+   "x": 40.3,
+   "y": 10.43,
+   "z": 1.03,
+   "stand": [
+    40.85,
+    10.43
+   ],
+   "label": "Aisle 9 · back half · bay 4 · shelf 3"
+  },
+  {
+   "id": "P134",
+   "ean": "2990000001344",
+   "name": "Dishwasher Tablets 40 pk",
+   "price": 39,
+   "category": "Household cleaning",
+   "shape": "bottle",
+   "color": "#118AB2",
+   "aisle": 9,
+   "half": "N",
+   "side": "E",
+   "bay": 4,
+   "shelf": 2,
+   "x": 42.3,
+   "y": 10.43,
+   "z": 0.65,
+   "stand": [
+    41.75,
+    10.43
+   ],
+   "label": "Aisle 9 · back half · bay 4 · shelf 2"
+  },
+  {
+   "id": "P135",
+   "ean": "2990000001351",
+   "name": "Sponges 5 pk",
+   "price": 6.5,
+   "category": "Household cleaning",
+   "shape": "bottle",
+   "color": "#EF476F",
+   "aisle": 9,
+   "half": "N",
+   "side": "W",
+   "bay": 6,
+   "shelf": 4,
+   "x": 40.3,
+   "y": 12.93,
+   "z": 1.41,
+   "stand": [
+    40.85,
+    12.93
+   ],
+   "label": "Aisle 9 · back half · bay 6 · shelf 4"
+  },
+  {
+   "id": "P136",
+   "ean": "2990000001368",
+   "name": "Garbage Bags 30 pk",
+   "price": 12.25,
+   "category": "Household cleaning",
+   "shape": "bottle",
+   "color": "#EF476F",
+   "aisle": 9,
+   "half": "N",
+   "side": "E",
+   "bay": 6,
+   "shelf": 5,
+   "x": 42.3,
+   "y": 12.93,
+   "z": 1.7899999999999998,
+   "stand": [
+    41.75,
+    12.93
+   ],
+   "label": "Aisle 9 · back half · bay 6 · shelf 5"
+  },
+  {
+   "id": "P137",
+   "ean": "2990000001375",
+   "name": "Toilet Tissue 12 rolls",
+   "price": 21.5,
+   "category": "Paper & laundry",
+   "shape": "bag",
+   "color": "#3A86FF",
+   "aisle": 9,
+   "half": "S",
+   "side": "W",
+   "bay": 1,
+   "shelf": 3,
+   "x": 40.3,
+   "y": 17.43,
+   "z": 1.03,
+   "stand": [
+    40.85,
+    17.43
+   ],
+   "label": "Aisle 9 · front half · bay 1 · shelf 3"
+  },
+  {
+   "id": "P138",
+   "ean": "2990000001382",
+   "name": "Kitchen Towels 4 rolls",
+   "price": 12.75,
+   "category": "Paper & laundry",
+   "shape": "bag",
+   "color": "#E63946",
+   "aisle": 9,
+   "half": "S",
+   "side": "E",
+   "bay": 1,
+   "shelf": 2,
+   "x": 42.3,
+   "y": 17.43,
+   "z": 0.65,
+   "stand": [
+    41.75,
+    17.43
+   ],
+   "label": "Aisle 9 · front half · bay 1 · shelf 2"
+  },
+  {
+   "id": "P139",
+   "ean": "2990000001399",
+   "name": "Facial Tissues 5 boxes",
+   "price": 18.5,
+   "category": "Paper & laundry",
+   "shape": "bag",
+   "color": "#F4A261",
+   "aisle": 9,
+   "half": "S",
+   "side": "W",
+   "bay": 3,
+   "shelf": 4,
+   "x": 40.3,
+   "y": 19.93,
+   "z": 1.41,
+   "stand": [
+    40.85,
+    19.93
+   ],
+   "label": "Aisle 9 · front half · bay 3 · shelf 4"
+  },
+  {
+   "id": "P140",
+   "ean": "2990000001405",
+   "name": "Laundry Powder 3 kg",
+   "price": 32.5,
+   "category": "Paper & laundry",
+   "shape": "bag",
+   "color": "#D62828",
+   "aisle": 9,
+   "half": "S",
+   "side": "E",
+   "bay": 3,
+   "shelf": 1,
+   "x": 42.3,
+   "y": 19.93,
+   "z": 0.27,
+   "stand": [
+    41.75,
+    19.93
+   ],
+   "label": "Aisle 9 · front half · bay 3 · shelf 1"
+  },
+  {
+   "id": "P141",
+   "ean": "2990000001412",
+   "name": "Laundry Liquid 2 L",
+   "price": 29.75,
+   "category": "Paper & laundry",
+   "shape": "bag",
+   "color": "#2A9D8F",
+   "aisle": 9,
+   "half": "S",
+   "side": "W",
+   "bay": 4,
+   "shelf": 3,
+   "x": 40.3,
+   "y": 21.18,
+   "z": 1.03,
+   "stand": [
+    40.85,
+    21.18
+   ],
+   "label": "Aisle 9 · front half · bay 4 · shelf 3"
+  },
+  {
+   "id": "P142",
+   "ean": "2990000001429",
+   "name": "Fabric Softener 1.5 L",
+   "price": 14.25,
+   "category": "Paper & laundry",
+   "shape": "bag",
+   "color": "#EF476F",
+   "aisle": 9,
+   "half": "S",
+   "side": "E",
+   "bay": 4,
+   "shelf": 2,
+   "x": 42.3,
+   "y": 21.18,
+   "z": 0.65,
+   "stand": [
+    41.75,
+    21.18
+   ],
+   "label": "Aisle 9 · front half · bay 4 · shelf 2"
+  },
+  {
+   "id": "P143",
+   "ean": "2990000001436",
+   "name": "Stain Remover 1 L",
+   "price": 16.5,
+   "category": "Paper & laundry",
+   "shape": "bag",
+   "color": "#D62828",
+   "aisle": 9,
+   "half": "S",
+   "side": "W",
+   "bay": 6,
+   "shelf": 4,
+   "x": 40.3,
+   "y": 23.68,
+   "z": 1.41,
+   "stand": [
+    40.85,
+    23.68
+   ],
+   "label": "Aisle 9 · front half · bay 6 · shelf 4"
+  },
+  {
+   "id": "P144",
+   "ean": "2990000001443",
+   "name": "Dry Cat Food 2 kg",
+   "price": 34.5,
+   "category": "Pet food",
+   "shape": "bag",
+   "color": "#E63946",
+   "aisle": 10,
+   "half": "N",
+   "side": "W",
+   "bay": 1,
+   "shelf": 3,
+   "x": 43.7,
+   "y": 6.68,
+   "z": 1.03,
+   "stand": [
+    44.15,
+    6.68
+   ],
+   "label": "Aisle 10 · back half · bay 1 · shelf 3"
+  },
+  {
+   "id": "P145",
+   "ean": "2990000001450",
+   "name": "Wet Cat Food 12 × 85 g",
+   "price": 27.25,
+   "category": "Pet food",
+   "shape": "bag",
+   "color": "#7B2CBF",
+   "aisle": 10,
+   "half": "N",
+   "side": "W",
+   "bay": 2,
+   "shelf": 2,
+   "x": 43.7,
+   "y": 7.93,
+   "z": 0.65,
+   "stand": [
+    44.15,
+    7.93
+   ],
+   "label": "Aisle 10 · back half · bay 2 · shelf 2"
+  },
+  {
+   "id": "P146",
+   "ean": "2990000001467",
+   "name": "Dry Dog Food 3 kg",
+   "price": 48,
+   "category": "Pet food",
+   "shape": "bag",
+   "color": "#7B2CBF",
+   "aisle": 10,
+   "half": "N",
+   "side": "W",
+   "bay": 4,
+   "shelf": 4,
+   "x": 43.7,
+   "y": 10.43,
+   "z": 1.41,
+   "stand": [
+    44.15,
+    10.43
+   ],
+   "label": "Aisle 10 · back half · bay 4 · shelf 4"
+  },
+  {
+   "id": "P147",
+   "ean": "2990000001474",
+   "name": "Dog Treats 200 g",
+   "price": 15.75,
+   "category": "Pet food",
+   "shape": "bag",
+   "color": "#457B9D",
+   "aisle": 10,
+   "half": "N",
+   "side": "W",
+   "bay": 5,
+   "shelf": 1,
+   "x": 43.7,
+   "y": 11.68,
+   "z": 0.27,
+   "stand": [
+    44.15,
+    11.68
+   ],
+   "label": "Aisle 10 · back half · bay 5 · shelf 1"
+  },
+  {
+   "id": "P148",
+   "ean": "2990000001481",
+   "name": "Cat Litter 10 L",
+   "price": 22.5,
+   "category": "Pet food",
+   "shape": "bag",
+   "color": "#457B9D",
+   "aisle": 10,
+   "half": "N",
+   "side": "W",
+   "bay": 6,
+   "shelf": 3,
+   "x": 43.7,
+   "y": 12.93,
+   "z": 1.03,
+   "stand": [
+    44.15,
+    12.93
+   ],
+   "label": "Aisle 10 · back half · bay 6 · shelf 3"
+  },
+  {
+   "id": "P149",
+   "ean": "2990000001498",
+   "name": "Organic Oats 500 g",
+   "price": 15.25,
+   "category": "Health & organic",
+   "shape": "box",
+   "color": "#118AB2",
+   "aisle": 0,
+   "side": "W",
+   "bay": 1,
+   "shelf": 3,
+   "x": 11.7,
+   "y": 7,
+   "z": 1.03,
+   "stand": [
+    11,
+    7
+   ],
+   "label": "Health & organic · bay 1"
+  },
+  {
+   "id": "P150",
+   "ean": "2990000001504",
+   "name": "Gluten-free Pasta 400 g",
+   "price": 13.5,
+   "category": "Health & organic",
+   "shape": "box",
+   "color": "#FF7F51",
+   "aisle": 0,
+   "side": "W",
+   "bay": 2,
+   "shelf": 3,
+   "x": 11.7,
+   "y": 9.8,
+   "z": 1.03,
+   "stand": [
+    11,
+    9.8
+   ],
+   "label": "Health & organic · bay 2"
+  },
+  {
+   "id": "P151",
+   "ean": "2990000001511",
+   "name": "Almond Milk 1 L",
+   "price": 14.75,
+   "category": "Health & organic",
+   "shape": "box",
+   "color": "#E9C46A",
+   "aisle": 0,
+   "side": "W",
+   "bay": 3,
+   "shelf": 3,
+   "x": 11.7,
+   "y": 12.6,
+   "z": 1.03,
+   "stand": [
+    11,
+    12.6
+   ],
+   "label": "Health & organic · bay 3"
+  },
+  {
+   "id": "P152",
+   "ean": "2990000001528",
+   "name": "Chia Seeds 300 g",
+   "price": 17.5,
+   "category": "Health & organic",
+   "shape": "box",
+   "color": "#118AB2",
+   "aisle": 0,
+   "side": "W",
+   "bay": 4,
+   "shelf": 3,
+   "x": 11.7,
+   "y": 15.4,
+   "z": 1.03,
+   "stand": [
+    11,
+    15.4
+   ],
+   "label": "Health & organic · bay 4"
+  },
+  {
+   "id": "P153",
+   "ean": "2990000001535",
+   "name": "Protein Bar 60 g",
+   "price": 9.25,
+   "category": "Health & organic",
+   "shape": "box",
+   "color": "#7B2CBF",
+   "aisle": 0,
+   "side": "W",
+   "bay": 5,
+   "shelf": 3,
+   "x": 11.7,
+   "y": 18.2,
+   "z": 1.03,
+   "stand": [
+    11,
+    18.2
+   ],
+   "label": "Health & organic · bay 5"
+  },
+  {
+   "id": "P154",
+   "ean": "2990000001542",
+   "name": "Rice Cakes 130 g",
+   "price": 7.75,
+   "category": "Health & organic",
+   "shape": "box",
+   "color": "#FF7F51",
+   "aisle": 0,
+   "side": "W",
+   "bay": 6,
+   "shelf": 3,
+   "x": 11.7,
+   "y": 21,
+   "z": 1.03,
+   "stand": [
+    11,
+    21
+   ],
+   "label": "Health & organic · bay 6"
+  },
+  {
+   "id": "P155",
+   "ean": "2990000001559",
+   "name": "Fresh Milk Full Fat 2 L",
+   "price": 11.5,
+   "category": "Dairy & chilled",
+   "shape": "carton",
+   "color": "#E9C46A",
+   "zone": "dairy",
+   "x": 15.7,
+   "y": 1,
+   "z": 1,
+   "stand": [
+    15.7,
+    2.6
+   ],
+   "label": "Dairy wall · fridge 1"
+  },
+  {
+   "id": "P156",
+   "ean": "2990000001566",
+   "name": "Fresh Milk Low Fat 1 L",
+   "price": 6.25,
+   "category": "Dairy & chilled",
+   "shape": "carton",
+   "color": "#FF7F51",
+   "zone": "dairy",
+   "x": 18.1,
+   "y": 1,
+   "z": 1,
+   "stand": [
+    18.1,
+    2.6
+   ],
+   "label": "Dairy wall · fridge 2"
+  },
+  {
+   "id": "P157",
+   "ean": "2990000001573",
+   "name": "Laban 1 L",
+   "price": 5.75,
+   "category": "Dairy & chilled",
+   "shape": "carton",
+   "color": "#7B2CBF",
+   "zone": "dairy",
+   "x": 20.5,
+   "y": 1,
+   "z": 1,
+   "stand": [
+    20.5,
+    2.6
+   ],
+   "label": "Dairy wall · fridge 3"
+  },
+  {
+   "id": "P158",
+   "ean": "2990000001580",
+   "name": "Greek Yogurt 500 g",
+   "price": 12.25,
+   "category": "Dairy & chilled",
+   "shape": "carton",
+   "color": "#8338EC",
+   "zone": "dairy",
+   "x": 22.9,
+   "y": 1,
+   "z": 1,
+   "stand": [
+    22.9,
+    2.6
+   ],
+   "label": "Dairy wall · fridge 4"
+  },
+  {
+   "id": "P159",
+   "ean": "2990000001597",
+   "name": "Plain Yogurt 1 kg",
+   "price": 8.75,
+   "category": "Dairy & chilled",
+   "shape": "carton",
+   "color": "#5E60CE",
+   "zone": "dairy",
+   "x": 25.3,
+   "y": 1,
+   "z": 1,
+   "stand": [
+    25.3,
+    2.6
+   ],
+   "label": "Dairy wall · fridge 5"
+  },
+  {
+   "id": "P160",
+   "ean": "2990000001603",
+   "name": "Labneh 400 g",
+   "price": 11.5,
+   "category": "Dairy & chilled",
+   "shape": "carton",
+   "color": "#06D6A0",
+   "zone": "dairy",
+   "x": 27.7,
+   "y": 1,
+   "z": 1,
+   "stand": [
+    27.7,
+    2.6
+   ],
+   "label": "Dairy wall · fridge 6"
+  },
+  {
+   "id": "P161",
+   "ean": "2990000001610",
+   "name": "Cheddar Slices 200 g",
+   "price": 10.25,
+   "category": "Dairy & chilled",
+   "shape": "carton",
+   "color": "#118AB2",
+   "zone": "dairy",
+   "x": 30.1,
+   "y": 1,
+   "z": 1,
+   "stand": [
+    30.1,
+    2.6
+   ],
+   "label": "Dairy wall · fridge 7"
+  },
+  {
+   "id": "P162",
+   "ean": "2990000001627",
+   "name": "Halloumi 250 g",
+   "price": 16.5,
+   "category": "Dairy & chilled",
+   "shape": "carton",
+   "color": "#5E60CE",
+   "zone": "dairy",
+   "x": 32.5,
+   "y": 1,
+   "z": 1,
+   "stand": [
+    32.5,
+    2.6
+   ],
+   "label": "Dairy wall · fridge 8"
+  },
+  {
+   "id": "P163",
+   "ean": "2990000001634",
+   "name": "Feta Cheese 400 g",
+   "price": 15.25,
+   "category": "Dairy & chilled",
+   "shape": "carton",
+   "color": "#118AB2",
+   "zone": "dairy",
+   "x": 34.9,
+   "y": 1,
+   "z": 1,
+   "stand": [
+    34.9,
+    2.6
+   ],
+   "label": "Dairy wall · fridge 9"
+  },
+  {
+   "id": "P164",
+   "ean": "2990000001641",
+   "name": "Butter Salted 200 g",
+   "price": 11.75,
+   "category": "Dairy & chilled",
+   "shape": "carton",
+   "color": "#FF7F51",
+   "zone": "dairy",
+   "x": 37.3,
+   "y": 1,
+   "z": 1,
+   "stand": [
+    37.3,
+    2.6
+   ],
+   "label": "Dairy wall · fridge 10"
+  },
+  {
+   "id": "P165",
+   "ean": "2990000001658",
+   "name": "Eggs Large 30 pk",
+   "price": 22.5,
+   "category": "Dairy & chilled",
+   "shape": "carton",
+   "color": "#264653",
+   "zone": "dairy",
+   "x": 39.7,
+   "y": 1,
+   "z": 1,
+   "stand": [
+    39.7,
+    2.6
+   ],
+   "label": "Dairy wall · fridge 11"
+  },
+  {
+   "id": "P166",
+   "ean": "2990000001665",
+   "name": "Eggs Free-range 12 pk",
+   "price": 14.5,
+   "category": "Dairy & chilled",
+   "shape": "carton",
+   "color": "#8AB17D",
+   "zone": "dairy",
+   "x": 42.1,
+   "y": 1,
+   "z": 1,
+   "stand": [
+    42.1,
+    2.6
+   ],
+   "label": "Dairy wall · fridge 12"
+  },
+  {
+   "id": "P167",
+   "ean": "2990000001672",
+   "name": "Cream Cheese 200 g",
+   "price": 9.75,
+   "category": "Dairy & chilled",
+   "shape": "carton",
+   "color": "#457B9D",
+   "zone": "dairy",
+   "x": 15.7,
+   "y": 1,
+   "z": 1,
+   "stand": [
+    15.7,
+    2.6
+   ],
+   "label": "Dairy wall · fridge 1"
+  },
+  {
+   "id": "P168",
+   "ean": "2990000001689",
+   "name": "Mozzarella 200 g",
+   "price": 12.5,
+   "category": "Dairy & chilled",
+   "shape": "carton",
+   "color": "#457B9D",
+   "zone": "dairy",
+   "x": 18.1,
+   "y": 1,
+   "z": 1,
+   "stand": [
+    18.1,
+    2.6
+   ],
+   "label": "Dairy wall · fridge 2"
+  },
+  {
+   "id": "P169",
+   "ean": "2990000001696",
+   "name": "Frozen Peas 1 kg",
+   "price": 9.5,
+   "category": "Frozen",
+   "shape": "box",
+   "color": "#06D6A0",
+   "zone": "frozen",
+   "x": 49.2,
+   "y": 10.9,
+   "z": 1,
+   "stand": [
+    47.9,
+    10.9
+   ],
+   "label": "Frozen · freezer 1"
+  },
+  {
+   "id": "P170",
+   "ean": "2990000001702",
+   "name": "Mixed Vegetables 1 kg",
+   "price": 10.25,
+   "category": "Frozen",
+   "shape": "box",
+   "color": "#7B2CBF",
+   "zone": "frozen",
+   "x": 49.2,
+   "y": 12.95,
+   "z": 1,
+   "stand": [
+    47.9,
+    12.95
+   ],
+   "label": "Frozen · freezer 2"
+  },
+  {
+   "id": "P171",
+   "ean": "2990000001719",
+   "name": "French Fries 2.5 kg",
+   "price": 17.75,
+   "category": "Frozen",
+   "shape": "box",
+   "color": "#D62828",
+   "zone": "frozen",
+   "x": 49.2,
+   "y": 15,
+   "z": 1,
+   "stand": [
+    47.9,
+    15
+   ],
+   "label": "Frozen · freezer 3"
+  },
+  {
+   "id": "P172",
+   "ean": "2990000001726",
+   "name": "Chicken Nuggets 750 g",
+   "price": 24.5,
+   "category": "Frozen",
+   "shape": "box",
+   "color": "#264653",
+   "zone": "frozen",
+   "x": 49.2,
+   "y": 17.05,
+   "z": 1,
+   "stand": [
+    47.9,
+    17.05
+   ],
+   "label": "Frozen · freezer 4"
+  },
+  {
+   "id": "P173",
+   "ean": "2990000001733",
+   "name": "Frozen Paratha 20 pk",
+   "price": 16.25,
+   "category": "Frozen",
+   "shape": "box",
+   "color": "#06D6A0",
+   "zone": "frozen",
+   "x": 49.2,
+   "y": 19.1,
+   "z": 1,
+   "stand": [
+    47.9,
+    19.1
+   ],
+   "label": "Frozen · freezer 5"
+  },
+  {
+   "id": "P174",
+   "ean": "2990000001740",
+   "name": "Margherita Pizza 400 g",
+   "price": 18.5,
+   "category": "Frozen",
+   "shape": "box",
+   "color": "#2A9D8F",
+   "zone": "frozen",
+   "x": 49.2,
+   "y": 21.15,
+   "z": 1,
+   "stand": [
+    47.9,
+    21.15
+   ],
+   "label": "Frozen · freezer 6"
+  },
+  {
+   "id": "P175",
+   "ean": "2990000001757",
+   "name": "Vanilla Ice Cream 2 L",
+   "price": 21.75,
+   "category": "Frozen",
+   "shape": "box",
+   "color": "#3A86FF",
+   "zone": "frozen",
+   "x": 49.2,
+   "y": 10.9,
+   "z": 1,
+   "stand": [
+    47.9,
+    10.9
+   ],
+   "label": "Frozen · freezer 1"
+  },
+  {
+   "id": "P176",
+   "ean": "2990000001764",
+   "name": "Chocolate Ice Cream 1 L",
+   "price": 16.5,
+   "category": "Frozen",
+   "shape": "box",
+   "color": "#8338EC",
+   "zone": "frozen",
+   "x": 49.2,
+   "y": 12.95,
+   "z": 1,
+   "stand": [
+    47.9,
+    12.95
+   ],
+   "label": "Frozen · freezer 2"
+  },
+  {
+   "id": "P177",
+   "ean": "2990000001771",
+   "name": "Frozen Shrimp 500 g",
+   "price": 34.25,
+   "category": "Frozen",
+   "shape": "box",
+   "color": "#118AB2",
+   "zone": "frozen",
+   "x": 49.2,
+   "y": 15,
+   "z": 1,
+   "stand": [
+    47.9,
+    15
+   ],
+   "label": "Frozen · freezer 3"
+  },
+  {
+   "id": "P178",
+   "ean": "2990000001788",
+   "name": "Samosas Vegetable 24 pk",
+   "price": 19.5,
+   "category": "Frozen",
+   "shape": "box",
+   "color": "#457B9D",
+   "zone": "frozen",
+   "x": 49.2,
+   "y": 17.05,
+   "z": 1,
+   "stand": [
+    47.9,
+    17.05
+   ],
+   "label": "Frozen · freezer 4"
+  },
+  {
+   "id": "P179",
+   "ean": "2990000001795",
+   "name": "Bananas per kg",
+   "price": 6.25,
+   "category": "Fresh produce",
+   "shape": "fruit",
+   "color": "#3A86FF",
+   "zone": "produce",
+   "x": 4.4,
+   "y": 9.2,
+   "z": 1,
+   "stand": [
+    5.75,
+    9.2
+   ],
+   "label": "Fresh produce · table 1"
+  },
+  {
+   "id": "P180",
+   "ean": "2990000001801",
+   "name": "Red Apples per kg",
+   "price": 9.5,
+   "category": "Fresh produce",
+   "shape": "fruit",
+   "color": "#264653",
+   "zone": "produce",
+   "x": 7.8,
+   "y": 9.2,
+   "z": 1,
+   "stand": [
+    9.15,
+    9.2
+   ],
+   "label": "Fresh produce · table 2"
+  },
+  {
+   "id": "P181",
+   "ean": "2990000001818",
+   "name": "Oranges per kg",
+   "price": 6.75,
+   "category": "Fresh produce",
+   "shape": "fruit",
+   "color": "#3A86FF",
+   "zone": "produce",
+   "x": 4.4,
+   "y": 14.4,
+   "z": 1,
+   "stand": [
+    5.75,
+    14.4
+   ],
+   "label": "Fresh produce · table 3"
+  },
+  {
+   "id": "P182",
+   "ean": "2990000001825",
+   "name": "Tomatoes per kg",
+   "price": 5.25,
+   "category": "Fresh produce",
+   "shape": "fruit",
+   "color": "#2A9D8F",
+   "zone": "produce",
+   "x": 7.8,
+   "y": 14.4,
+   "z": 1,
+   "stand": [
+    9.15,
+    14.4
+   ],
+   "label": "Fresh produce · table 4"
+  },
+  {
+   "id": "P183",
+   "ean": "2990000001832",
+   "name": "Cucumbers per kg",
+   "price": 4.75,
+   "category": "Fresh produce",
+   "shape": "fruit",
+   "color": "#06D6A0",
+   "zone": "produce",
+   "x": 4.4,
+   "y": 19.6,
+   "z": 1,
+   "stand": [
+    5.75,
+    19.6
+   ],
+   "label": "Fresh produce · table 5"
+  },
+  {
+   "id": "P184",
+   "ean": "2990000001849",
+   "name": "Potatoes per kg",
+   "price": 3.5,
+   "category": "Fresh produce",
+   "shape": "fruit",
+   "color": "#FB5607",
+   "zone": "produce",
+   "x": 7.8,
+   "y": 19.6,
+   "z": 1,
+   "stand": [
+    9.15,
+    19.6
+   ],
+   "label": "Fresh produce · table 6"
+  },
+  {
+   "id": "P185",
+   "ean": "2990000001856",
+   "name": "Onions per kg",
+   "price": 3.25,
+   "category": "Fresh produce",
+   "shape": "fruit",
+   "color": "#8338EC",
+   "zone": "produce",
+   "x": 6.1,
+   "y": 24.6,
+   "z": 1,
+   "stand": [
+    7.45,
+    24.6
+   ],
+   "label": "Fresh produce · table 7"
+  },
+  {
+   "id": "P186",
+   "ean": "2990000001863",
+   "name": "Avocados each",
+   "price": 4.5,
+   "category": "Fresh produce",
+   "shape": "fruit",
+   "color": "#FB5607",
+   "zone": "produce",
+   "x": 1.1,
+   "y": 7,
+   "z": 1,
+   "stand": [
+    2.4,
+    7
+   ],
+   "label": "Fresh produce · wall 1"
+  },
+  {
+   "id": "P187",
+   "ean": "2990000001870",
+   "name": "Lemons per kg",
+   "price": 7.25,
+   "category": "Fresh produce",
+   "shape": "fruit",
+   "color": "#118AB2",
+   "zone": "produce",
+   "x": 1.1,
+   "y": 9.6,
+   "z": 1,
+   "stand": [
+    2.4,
+    9.6
+   ],
+   "label": "Fresh produce · wall 2"
+  },
+  {
+   "id": "P188",
+   "ean": "2990000001887",
+   "name": "Carrots per kg",
+   "price": 3.75,
+   "category": "Fresh produce",
+   "shape": "fruit",
+   "color": "#5E60CE",
+   "zone": "produce",
+   "x": 1.1,
+   "y": 12.2,
+   "z": 1,
+   "stand": [
+    2.4,
+    12.2
+   ],
+   "label": "Fresh produce · wall 3"
+  },
+  {
+   "id": "P189",
+   "ean": "2990000001894",
+   "name": "Mangoes per kg",
+   "price": 12.5,
+   "category": "Fresh produce",
+   "shape": "fruit",
+   "color": "#118AB2",
+   "zone": "produce",
+   "x": 1.1,
+   "y": 14.8,
+   "z": 1,
+   "stand": [
+    2.4,
+    14.8
+   ],
+   "label": "Fresh produce · wall 4"
+  },
+  {
+   "id": "P190",
+   "ean": "2990000001900",
+   "name": "Grapes Red per kg",
+   "price": 14.25,
+   "category": "Fresh produce",
+   "shape": "fruit",
+   "color": "#E63946",
+   "zone": "produce",
+   "x": 1.1,
+   "y": 17.4,
+   "z": 1,
+   "stand": [
+    2.4,
+    17.4
+   ],
+   "label": "Fresh produce · wall 5"
+  },
+  {
+   "id": "P191",
+   "ean": "2990000001917",
+   "name": "Fresh Mint bunch",
+   "price": 2.25,
+   "category": "Fresh produce",
+   "shape": "fruit",
+   "color": "#8AB17D",
+   "zone": "produce",
+   "x": 1.1,
+   "y": 20,
+   "z": 1,
+   "stand": [
+    2.4,
+    20
+   ],
+   "label": "Fresh produce · wall 6"
+  },
+  {
+   "id": "P192",
+   "ean": "2990000001924",
+   "name": "Coriander bunch",
+   "price": 2.25,
+   "category": "Fresh produce",
+   "shape": "fruit",
+   "color": "#FB5607",
+   "zone": "produce",
+   "x": 1.1,
+   "y": 22.6,
+   "z": 1,
+   "stand": [
+    2.4,
+    22.6
+   ],
+   "label": "Fresh produce · wall 7"
+  },
+  {
+   "id": "P193",
+   "ean": "2990000001931",
+   "name": "Dates Medjool 1 kg",
+   "price": 39,
+   "category": "Fresh produce",
+   "shape": "fruit",
+   "color": "#264653",
+   "zone": "produce",
+   "x": 1.1,
+   "y": 25.2,
+   "z": 1,
+   "stand": [
+    2.4,
+    25.2
+   ],
+   "label": "Fresh produce · wall 8"
+  },
+  {
+   "id": "P194",
+   "ean": "2990000001948",
+   "name": "Watermelon each",
+   "price": 14.5,
+   "category": "Fresh produce",
+   "shape": "fruit",
+   "color": "#118AB2",
+   "zone": "produce",
+   "x": 4.4,
+   "y": 9.2,
+   "z": 1,
+   "stand": [
+    5.75,
+    9.2
+   ],
+   "label": "Fresh produce · table 1"
+  },
+  {
+   "id": "P195",
+   "ean": "2990000001955",
+   "name": "Arabic Bread 6 pk",
+   "price": 3.5,
+   "category": "Bakery",
+   "shape": "bread",
+   "color": "#8AB17D",
+   "zone": "bakery",
+   "x": 46.6,
+   "y": 6.2,
+   "z": 1,
+   "stand": [
+    45.2,
+    6.2
+   ],
+   "label": "Bakery counter"
+  },
+  {
+   "id": "P196",
+   "ean": "2990000001962",
+   "name": "White Sandwich Loaf",
+   "price": 6.25,
+   "category": "Bakery",
+   "shape": "bread",
+   "color": "#E9C46A",
+   "zone": "bakery",
+   "x": 44.8,
+   "y": 2.5,
+   "z": 1,
+   "stand": [
+    44.4,
+    3.5
+   ],
+   "label": "Bakery bread rack"
+  },
+  {
+   "id": "P197",
+   "ean": "2990000001979",
+   "name": "Brown Loaf",
+   "price": 6.75,
+   "category": "Bakery",
+   "shape": "bread",
+   "color": "#06D6A0",
+   "zone": "bakery",
+   "x": 44.8,
+   "y": 8.6,
+   "z": 1,
+   "stand": [
+    44.4,
+    7.6
+   ],
+   "label": "Bakery bread rack"
+  },
+  {
+   "id": "P198",
+   "ean": "2990000001986",
+   "name": "Croissants 4 pk",
+   "price": 12.5,
+   "category": "Bakery",
+   "shape": "bread",
+   "color": "#FF7F51",
+   "zone": "bakery",
+   "x": 46.6,
+   "y": 6.2,
+   "z": 1,
+   "stand": [
+    45.2,
+    6.2
+   ],
+   "label": "Bakery counter"
+  },
+  {
+   "id": "P199",
+   "ean": "2990000001993",
+   "name": "Baguette",
+   "price": 4.75,
+   "category": "Bakery",
+   "shape": "bread",
+   "color": "#F4A261",
+   "zone": "bakery",
+   "x": 44.8,
+   "y": 2.5,
+   "z": 1,
+   "stand": [
+    44.4,
+    3.5
+   ],
+   "label": "Bakery bread rack"
+  },
+  {
+   "id": "P200",
+   "ean": "2990000002006",
+   "name": "Cinnamon Rolls 2 pk",
+   "price": 9.25,
+   "category": "Bakery",
+   "shape": "bread",
+   "color": "#118AB2",
+   "zone": "bakery",
+   "x": 44.8,
+   "y": 8.6,
+   "z": 1,
+   "stand": [
+    44.4,
+    7.6
+   ],
+   "label": "Bakery bread rack"
+  },
+  {
+   "id": "P201",
+   "ean": "2990000002013",
+   "name": "Chocolate Cake Slice",
+   "price": 11.5,
+   "category": "Bakery",
+   "shape": "bread",
+   "color": "#FFD166",
+   "zone": "bakery",
+   "x": 46.6,
+   "y": 6.2,
+   "z": 1,
+   "stand": [
+    45.2,
+    6.2
+   ],
+   "label": "Bakery counter"
+  },
+  {
+   "id": "P202",
+   "ean": "2990000002020",
+   "name": "Cheese Manakish",
+   "price": 5.5,
+   "category": "Bakery",
+   "shape": "bread",
+   "color": "#D62828",
+   "zone": "bakery",
+   "x": 44.8,
+   "y": 2.5,
+   "z": 1,
+   "stand": [
+    44.4,
+    3.5
+   ],
+   "label": "Bakery bread rack"
+  },
+  {
+   "id": "P203",
+   "ean": "2990000002037",
+   "name": "Chicken Breast per kg",
+   "price": 32.5,
+   "category": "Butcher · Fish · Deli",
+   "shape": "counter",
+   "color": "#D62828",
+   "zone": "deli",
+   "x": 7,
+   "y": 2.4,
+   "z": 1,
+   "stand": [
+    7,
+    3.8
+   ],
+   "label": "Butcher counter"
+  },
+  {
+   "id": "P204",
+   "ean": "2990000002044",
+   "name": "Lamb Chops per kg",
+   "price": 69,
+   "category": "Butcher · Fish · Deli",
+   "shape": "counter",
+   "color": "#EF476F",
+   "zone": "deli",
+   "x": 10.4,
+   "y": 2.4,
+   "z": 1,
+   "stand": [
+    10.4,
+    3.8
+   ],
+   "label": "Fish counter"
+  },
+  {
+   "id": "P205",
+   "ean": "2990000002051",
+   "name": "Beef Mince per kg",
+   "price": 42.5,
+   "category": "Butcher · Fish · Deli",
+   "shape": "counter",
+   "color": "#457B9D",
+   "zone": "deli",
+   "x": 13.4,
+   "y": 2.6,
+   "z": 1,
+   "stand": [
+    13.4,
+    4
+   ],
+   "label": "Deli counter"
+  },
+  {
+   "id": "P206",
+   "ean": "2990000002068",
+   "name": "Hammour Fillet per kg",
+   "price": 79,
+   "category": "Butcher · Fish · Deli",
+   "shape": "counter",
+   "color": "#E63946",
+   "zone": "deli",
+   "x": 7,
+   "y": 2.4,
+   "z": 1,
+   "stand": [
+    7,
+    3.8
+   ],
+   "label": "Butcher counter"
+  },
+  {
+   "id": "P207",
+   "ean": "2990000002075",
+   "name": "Salmon Fillet per kg",
+   "price": 89,
+   "category": "Butcher · Fish · Deli",
+   "shape": "counter",
+   "color": "#118AB2",
+   "zone": "deli",
+   "x": 10.4,
+   "y": 2.4,
+   "z": 1,
+   "stand": [
+    10.4,
+    3.8
+   ],
+   "label": "Fish counter"
+  },
+  {
+   "id": "P208",
+   "ean": "2990000002082",
+   "name": "Turkey Slices 200 g",
+   "price": 16.75,
+   "category": "Butcher · Fish · Deli",
+   "shape": "counter",
+   "color": "#8338EC",
+   "zone": "deli",
+   "x": 13.4,
+   "y": 2.6,
+   "z": 1,
+   "stand": [
+    13.4,
+    4
+   ],
+   "label": "Deli counter"
+  },
+  {
+   "id": "P209",
+   "ean": "2990000002099",
+   "name": "Olives Mix per kg",
+   "price": 34,
+   "category": "Butcher · Fish · Deli",
+   "shape": "counter",
+   "color": "#118AB2",
+   "zone": "deli",
+   "x": 7,
+   "y": 2.4,
+   "z": 1,
+   "stand": [
+    7,
+    3.8
+   ],
+   "label": "Butcher counter"
+  },
+  {
+   "id": "P210",
+   "ean": "2990000002105",
+   "name": "Toothpaste 100 ml",
+   "price": 9.75,
+   "category": "Pharmacy",
+   "shape": "box",
+   "color": "#D62828",
+   "zone": "pharmacy",
+   "x": 53.1,
+   "y": 29.4,
+   "z": 1,
+   "stand": [
+    51.9,
+    29.4
+   ],
+   "label": "Pharmacy & personal care"
+  },
+  {
+   "id": "P211",
+   "ean": "2990000002112",
+   "name": "Shampoo 400 ml",
+   "price": 21.5,
+   "category": "Pharmacy",
+   "shape": "box",
+   "color": "#E63946",
+   "zone": "pharmacy",
+   "x": 51.2,
+   "y": 25.6,
+   "z": 1,
+   "stand": [
+    51,
+    27.4
+   ],
+   "label": "Pharmacy & personal care"
+  },
+  {
+   "id": "P212",
+   "ean": "2990000002129",
+   "name": "Body Wash 500 ml",
+   "price": 17.25,
+   "category": "Pharmacy",
+   "shape": "box",
+   "color": "#2A9D8F",
+   "zone": "pharmacy",
+   "x": 53.1,
+   "y": 29.4,
+   "z": 1,
+   "stand": [
+    51.9,
+    29.4
+   ],
+   "label": "Pharmacy & personal care"
+  },
+  {
+   "id": "P213",
+   "ean": "2990000002136",
+   "name": "Baby Diapers Size 4 44 pk",
+   "price": 59,
+   "category": "Pharmacy",
+   "shape": "box",
+   "color": "#F4A261",
+   "zone": "pharmacy",
+   "x": 51.2,
+   "y": 25.6,
+   "z": 1,
+   "stand": [
+    51,
+    27.4
+   ],
+   "label": "Pharmacy & personal care"
+  },
+  {
+   "id": "P214",
+   "ean": "2990000002143",
+   "name": "Baby Wipes 3 × 64",
+   "price": 24.5,
+   "category": "Pharmacy",
+   "shape": "box",
+   "color": "#F4A261",
+   "zone": "pharmacy",
+   "x": 53.1,
+   "y": 29.4,
+   "z": 1,
+   "stand": [
+    51.9,
+    29.4
+   ],
+   "label": "Pharmacy & personal care"
+  },
+  {
+   "id": "P215",
+   "ean": "2990000002150",
+   "name": "Sunscreen SPF50 200 ml",
+   "price": 49.5,
+   "category": "Pharmacy",
+   "shape": "box",
+   "color": "#F4A261",
+   "zone": "pharmacy",
+   "x": 51.2,
+   "y": 25.6,
+   "z": 1,
+   "stand": [
+    51,
+    27.4
+   ],
+   "label": "Pharmacy & personal care"
+  },
+  {
+   "id": "P216",
+   "ean": "2990000002167",
+   "name": "Paracetamol 500 mg 24 tabs",
+   "price": 6.5,
+   "category": "Pharmacy",
+   "shape": "box",
+   "color": "#E63946",
+   "zone": "pharmacy",
+   "x": 53.1,
+   "y": 29.4,
+   "z": 1,
+   "stand": [
+    51.9,
+    29.4
+   ],
+   "label": "Pharmacy & personal care"
+  },
+  {
+   "id": "P217",
+   "ean": "2990000002174",
+   "name": "Hand Sanitiser 500 ml",
+   "price": 14.25,
+   "category": "Pharmacy",
+   "shape": "box",
+   "color": "#8338EC",
+   "zone": "pharmacy",
+   "x": 51.2,
+   "y": 25.6,
+   "z": 1,
+   "stand": [
+    51,
+    27.4
+   ],
+   "label": "Pharmacy & personal care"
+  }
+ ],
+ "crossAisle": {
+  "y0": 14.75,
+  "y1": 16.75
+ }
+}
