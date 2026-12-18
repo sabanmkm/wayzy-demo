@@ -207,16 +207,20 @@ function onMotion(e) {
   if (!above && d > .75) { above = true; peak = d; }
   else if (above) { peak = Math.max(peak, d); if (d < .1) { above = false; if (now - lastStep > 350 && peak < 9) { lastStep = now; sensorStep(now); } } }
 }
+// Direction: the gyroscope steers (metal in the room does not bend it). The compass is only a fallback and is logged for comparison.
+let compass = null, gyroOK = false;
 function onOrient(e) {
-  let h = null;
-  if (typeof e.webkitCompassHeading === 'number') h = e.webkitCompassHeading;            // iPhone
-  else if (e.absolute && e.alpha !== null) h = (360 - e.alpha) % 360;                 // Android
-  if (h === null) return;
-  const so = (screen.orientation && screen.orientation.angle) || 0; h = (h + so) % 360;
+  const so = (screen.orientation && screen.orientation.angle) || 0;
+  let c = null, g = null;
+  if (typeof e.webkitCompassHeading === 'number' && e.webkitCompassHeading >= 0) c = e.webkitCompassHeading;   // iPhone compass
+  else if (e.absolute && e.alpha !== null) c = (360 - e.alpha) % 360;                                        // Android compass
+  if (c !== null) compass = (c + so) % 360;
+  if (e.type === 'deviceorientation' && !e.absolute && e.alpha !== null) { g = (360 - e.alpha + so) % 360; gyroOK = true; }  // gyro
+  const h = gyroOK ? g : compass; if (h === null) return;
   if (!orientOn) { orientOn = true; sensorChip(); }
-  if (heading === null) heading = h; else { let d = ((h - heading + 540) % 360) - 180; heading = (heading + d * .25 + 360) % 360; }
+  if (heading === null) heading = h; else { let d = ((h - heading + 540) % 360) - 180; heading = (heading + d * (gyroOK ? .6 : .25) + 360) % 360; }
   hHist.push([Date.now(), heading]); while (hHist.length > 2 && Date.now() - hHist[0][0] > 1000) hHist.shift();
-  if (log.events.length < 200000 && running && (!onOrient.t || Date.now() - onOrient.t > 250)) { onOrient.t = Date.now(); log.events.push({t: onOrient.t, k: 'head', h: Math.round(heading)}); }
+  if (log.events.length < 200000 && running && (!onOrient.t || Date.now() - onOrient.t > 250)) { onOrient.t = Date.now(); log.events.push({t: onOrient.t, k: 'head', h: Math.round(heading), c: compass === null ? null : Math.round(compass)}); }
   if (!onOrient.d || Date.now() - onOrient.d > 120) { onOrient.d = Date.now(); draw(); }
 }
 function sensorChip() { const c = $('sensor'); c.textContent = sim ? 'Practice' : motionOn && orientOn ? 'Sensors on' : motionOn ? 'No compass' : orientOn ? 'No motion' : 'Sensors off'; c.classList.toggle('live', sim || (motionOn && orientOn)); }
@@ -224,7 +228,7 @@ async function askSensors() {
   try { if (typeof DeviceMotionEvent !== 'undefined' && DeviceMotionEvent.requestPermission) await DeviceMotionEvent.requestPermission(); } catch (e) {}
   try { if (typeof DeviceOrientationEvent !== 'undefined' && DeviceOrientationEvent.requestPermission) await DeviceOrientationEvent.requestPermission(); } catch (e) {}
   addEventListener('devicemotion', onMotion);
-  if ('ondeviceorientationabsolute' in window) addEventListener('deviceorientationabsolute', onOrient); else addEventListener('deviceorientation', onOrient);
+  addEventListener('deviceorientation', onOrient); if ('ondeviceorientationabsolute' in window) addEventListener('deviceorientationabsolute', onOrient);
   setTimeout(() => { if (!motionOn || !orientOn) banner(!motionOn && !orientOn ? 'No sensors found. Open this page on your phone in Chrome or Safari, or use Practice mode.' : !orientOn ? 'Compass not available on this phone.' : 'Step sensor not available on this phone.'); }, 2500);
 }
 
@@ -237,7 +241,7 @@ $('bGo').onclick = () => {
   if (!sim && heading === null) { banner('Waiting for the compass… move the phone in a slow figure 8, then try again.'); return; }
   offset = sim ? 0 : heading; if (sim) simHead = 0;
   pos = {x: START.x + START.w / 2, y: START.y + START.h / 2}; trail = [{...pos}]; steps = 0; dist = 0; pend = null; lastAcc = 0; gaps = [];
-  running = true; log.startedAt = new Date().toISOString(); log.stepLength = stepLen; log.events.push({t: Date.now(), k: 'start', offset: Math.round(offset || 0), sim});
+  running = true; log.startedAt = new Date().toISOString(); log.stepLength = stepLen; log.events.push({t: Date.now(), k: 'start', offset: Math.round(offset || 0), sim, steer: gyroOK ? 'gyro' : 'compass'});
   $('bStart').textContent = 'Stop'; $('bStart').classList.remove('main'); $('bHere').disabled = false; $('bHere').classList.add('main');
   close(); follow = true; draw(); banner('Walk normally. The blue arrow should follow you.', 3000);
 };
