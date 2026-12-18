@@ -167,19 +167,26 @@ function stepMove(aFixed) {
 
 // ---------- step check ----------
 // A shake only counts as a step when it is part of steady walking:
-// - the first shake after standing still waits; it counts only if a second one follows within 1.1 s (turning on the spot is ignored)
+// - after standing still, shakes wait until 3 come in a steady rhythm (shuffling while you turn is ignored)
+// - a shake while you turn quickly on the spot (more than 30° in 0.4 s) is ignored
 // - a shake much faster than your walking rhythm is ignored (the jolt when you stop)
-let pend = null, lastAcc = 0, gaps = [];
+let pend = null, lastAcc = 0, gaps = [], hHist = [];
+// how far you turned in the last 0.4 s
+function spin(now) { const old = hHist.find(h => now - h[0] <= 400); return old && heading !== null ? Math.abs(((heading - old[1] + 540) % 360) - 180) : 0; }
 const rhythm = () => gaps.length < 3 ? 650 : [...gaps].sort((a, b) => a - b)[gaps.length >> 1];
 function skipStep(t, why) { log.events.push({t, k: 'skip', why}); }
 function sensorStep(now) {
-  if (pend) {
-    const g = now - pend.t;
-    if (g > 1100) { skipStep(pend.t, 'alone'); pend = {t: now, a: mapAngle()}; return; }
-    stepMove(pend.a); stepMove(); gaps.push(g); lastAcc = now; pend = null; return;
+  const sp = spin(now); if (sp > 30) { skipStep(now, 'turn'); return; }   // turning on the spot
+  if (pend) {   // not walking yet: wait until 3 shakes come in a steady rhythm
+    const g = now - pend[pend.length - 1].t;
+    if (g > 1100) { pend.forEach(p => skipStep(p.t, 'alone')); pend = [{t: now, a: mapAngle()}]; return; }
+    if (g < 300) return;
+    pend.push({t: now, a: mapAngle()}); gaps.push(g);
+    if (pend.length < 3) return;
+    pend.forEach(p => stepMove(p.a)); pend = null; lastAcc = now; return;
   }
   const gap = now - lastAcc;
-  if (!lastAcc || gap > 1500) { pend = {t: now, a: mapAngle()}; return; }
+  if (!lastAcc || gap > 1500) { gaps = []; pend = [{t: now, a: mapAngle()}]; return; }
   if (gap < Math.max(300, rhythm() * .65)) { skipStep(now, 'fast'); return; }
   stepMove(); gaps.push(gap); if (gaps.length > 6) gaps.shift(); lastAcc = now;
 }
@@ -196,9 +203,9 @@ function onMotion(e) {
   const d = fast - base;
   if (log.motion.length < 60000 && (running || cal)) log.motion.push([now, Math.round(m * 100) / 100]);
   if (!running && !cal) return;
-  // one step = the signal rises clearly above its average, then falls back; at most one every 0.28 s
+  // one step = the signal rises clearly above its average, then falls back; at most one every 0.35 s (one foot can give a double bump)
   if (!above && d > .75) { above = true; peak = d; }
-  else if (above) { peak = Math.max(peak, d); if (d < .1) { above = false; if (now - lastStep > 280 && peak < 9) { lastStep = now; sensorStep(now); } } }
+  else if (above) { peak = Math.max(peak, d); if (d < .1) { above = false; if (now - lastStep > 350 && peak < 9) { lastStep = now; sensorStep(now); } } }
 }
 function onOrient(e) {
   let h = null;
@@ -208,6 +215,7 @@ function onOrient(e) {
   const so = (screen.orientation && screen.orientation.angle) || 0; h = (h + so) % 360;
   if (!orientOn) { orientOn = true; sensorChip(); }
   if (heading === null) heading = h; else { let d = ((h - heading + 540) % 360) - 180; heading = (heading + d * .25 + 360) % 360; }
+  hHist.push([Date.now(), heading]); while (hHist.length > 2 && Date.now() - hHist[0][0] > 1000) hHist.shift();
   if (log.events.length < 200000 && running && (!onOrient.t || Date.now() - onOrient.t > 250)) { onOrient.t = Date.now(); log.events.push({t: onOrient.t, k: 'head', h: Math.round(heading)}); }
   if (!onOrient.d || Date.now() - onOrient.d > 120) { onOrient.d = Date.now(); draw(); }
 }
