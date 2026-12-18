@@ -146,10 +146,13 @@ function fitView() { const b = $('wrap').getBoundingClientRect(); view.s = Math.
 const mapAngle = () => sim ? simHead : (heading === null || offset === null ? null : (heading - offset + 360) % 360);
 const inRect = (p, o, pad) => p.x > o.x - pad && p.x < o.x + o.w + pad && p.y > o.y - pad && p.y < o.y + o.h + pad;
 const blocked = p => p.x < BODY || p.y < BODY || p.x > COLS - BODY || p.y > ROWS - BODY || SOLID.some(o => inRect(p, o, o.type === 'wall' ? BODY : BODY * .6) && !(o.type === 'wall' && DOORS.some(d => inRect(p, d, BODY))));
-function stepMove(aFixed) {
+// Step length follows walking speed: slower steps are shorter. stepLen is your length at a normal pace (about 1.5 steps a second).
+const SPEEDK = .35;
+function lenNow() { const f = 1000 / rhythm(); return Math.min(.9, Math.max(.35, stepLen + (window.__k ?? SPEEDK) * (f - 1.5))); }
+function stepMove(aFixed, Lm) {
   if (cal) { cal.n++; $('cSteps').textContent = cal.n + ' steps'; log.events.push({t: Date.now(), k: 'calstep'}); return; }
   const a = aFixed ?? mapAngle(); if (a === null) return;
-  const L = stepLen / TILE, rad = a * Math.PI / 180;
+  const Lm2 = Lm ?? stepLen, L = Lm2 / TILE, rad = a * Math.PI / 180;
   const dx = Math.sin(rad) * L, dy = -Math.cos(rad) * L;
   // move in small pieces so a step can never jump over a thin wall
   let slid = false, cur = {...pos};
@@ -160,8 +163,8 @@ function stepMove(aFixed) {
     if (Math.abs(sx) >= Math.abs(sy) ? !blocked(nx) : false) cur = nx; else if (!blocked(ny)) cur = ny; else if (!blocked(nx)) cur = nx;
   }
   const n = cur;
-  pos = {x: n.x, y: n.y}; steps++; dist += stepLen; trail.push({...pos});
-  log.events.push({t: Date.now(), k: 'step', a: Math.round(a), x: r1(pos.x * 10) / 10, y: r1(pos.y * 10) / 10, slid});
+  pos = {x: n.x, y: n.y}; steps++; dist += Lm2; trail.push({...pos});
+  log.events.push({t: Date.now(), k: 'step', a: Math.round(a), L: Math.round(Lm2 * 100) / 100, x: r1(pos.x * 10) / 10, y: r1(pos.y * 10) / 10, slid});
   draw();
 }
 
@@ -183,12 +186,12 @@ function sensorStep(now) {
     if (g < 300) return;
     pend.push({t: now, a: mapAngle()}); gaps.push(g);
     if (pend.length < 3) return;
-    pend.forEach(p => stepMove(p.a)); pend = null; lastAcc = now; return;
+    const Lp = lenNow(); pend.forEach(p => stepMove(p.a, Lp)); pend = null; lastAcc = now; return;
   }
   const gap = now - lastAcc;
   if (!lastAcc || gap > 1500) { gaps = []; pend = [{t: now, a: mapAngle()}]; return; }
   if (gap < Math.max(300, rhythm() * .65)) { skipStep(now, 'fast'); return; }
-  stepMove(); gaps.push(gap); if (gaps.length > 6) gaps.shift(); lastAcc = now;
+  gaps.push(gap); if (gaps.length > 6) gaps.shift(); stepMove(undefined, lenNow()); lastAcc = now;
 }
 
 // ---------- sensors ----------
@@ -299,7 +302,8 @@ $('mCal').onclick = async () => { if (!sim) await askSensors(); $('cSteps').text
 $('cGo').onclick = () => {
   if (!cal) { pend = null; lastAcc = 0; gaps = []; cal = {n: 0, was: running}; running = true; offset = offset ?? heading ?? 0; $('cGo').textContent = 'Stop'; return; }
   const n = cal.n; running = cal.was; cal = null;
-  if (n >= 4) { stepLen = Math.round(6 / n * 100) / 100; try { localStorage.setItem('wz_step', stepLen); } catch (e) {} log.events.push({t: Date.now(), k: 'calibrate', steps: n, stepLength: stepLen}); banner(`Step length set to ${stepLen.toFixed(2)} m (${n} steps for 6 m)`); }
+  if (n >= 4) { stepLen = Math.round((6 / n - SPEEDK * (1000 / rhythm() - 1.5)) * 100) / 100;   // your length at a normal pace
+    try { localStorage.setItem('wz_step', stepLen); } catch (e) {} log.events.push({t: Date.now(), k: 'calibrate', steps: n, stepLength: stepLen}); banner(`Step length set to ${stepLen.toFixed(2)} m (${n} steps for 6 m)`); }
   else banner('Too few steps counted. Try again, walking normally.');
   close();
 };
