@@ -104,7 +104,7 @@ const SOLID = PLAN.objects.filter(o => !['door', 'point', 'start'].includes(o.ty
 const BODY = .25; // tiles: half body width kept clear of walls
 
 // ---------- state ----------
-let stepLen = +(localStorage.getItem('wz_step') || .7);        // metres
+let stepLen = +(localStorage.getItem('wz_step') || .6);        // metres
 let pos = {x: START.x + START.w / 2, y: START.y + START.h / 2}, trail = [], steps = 0, dist = 0;
 let heading = null, offset = null, running = false, follow = true, sim = false, simHead = 0;
 let checks = [], log = {startedAt: null, device: navigator.userAgent, plan: PLAN, stepLength: stepLen, events: [], motion: []};
@@ -146,9 +146,9 @@ function fitView() { const b = $('wrap').getBoundingClientRect(); view.s = Math.
 const mapAngle = () => sim ? simHead : (heading === null || offset === null ? null : (heading - offset + 360) % 360);
 const inRect = (p, o, pad) => p.x > o.x - pad && p.x < o.x + o.w + pad && p.y > o.y - pad && p.y < o.y + o.h + pad;
 const blocked = p => p.x < BODY || p.y < BODY || p.x > COLS - BODY || p.y > ROWS - BODY || SOLID.some(o => inRect(p, o, o.type === 'wall' ? BODY : BODY * .6) && !(o.type === 'wall' && DOORS.some(d => inRect(p, d, BODY))));
-function stepMove() {
+function stepMove(aFixed) {
   if (cal) { cal.n++; $('cSteps').textContent = cal.n + ' steps'; log.events.push({t: Date.now(), k: 'calstep'}); return; }
-  const a = mapAngle(); if (a === null) return;
+  const a = aFixed ?? mapAngle(); if (a === null) return;
   const L = stepLen / TILE, rad = a * Math.PI / 180;
   const dx = Math.sin(rad) * L, dy = -Math.cos(rad) * L;
   // move in small pieces so a step can never jump over a thin wall
@@ -165,6 +165,25 @@ function stepMove() {
   draw();
 }
 
+// ---------- step check ----------
+// A shake only counts as a step when it is part of steady walking:
+// - the first shake after standing still waits; it counts only if a second one follows within 1.1 s (turning on the spot is ignored)
+// - a shake much faster than your walking rhythm is ignored (the jolt when you stop)
+let pend = null, lastAcc = 0, gaps = [];
+const rhythm = () => gaps.length < 3 ? 650 : [...gaps].sort((a, b) => a - b)[gaps.length >> 1];
+function skipStep(t, why) { log.events.push({t, k: 'skip', why}); }
+function sensorStep(now) {
+  if (pend) {
+    const g = now - pend.t;
+    if (g > 1100) { skipStep(pend.t, 'alone'); pend = {t: now, a: mapAngle()}; return; }
+    stepMove(pend.a); stepMove(); gaps.push(g); lastAcc = now; pend = null; return;
+  }
+  const gap = now - lastAcc;
+  if (!lastAcc || gap > 1500) { pend = {t: now, a: mapAngle()}; return; }
+  if (gap < Math.max(300, rhythm() * .65)) { skipStep(now, 'fast'); return; }
+  stepMove(); gaps.push(gap); if (gaps.length > 6) gaps.shift(); lastAcc = now;
+}
+
 // ---------- sensors ----------
 let lastStep = 0, fast = null, base = null, above = false, peak = 0, motionOn = false, orientOn = false;
 function onMotion(e) {
@@ -179,7 +198,7 @@ function onMotion(e) {
   if (!running && !cal) return;
   // one step = the signal rises clearly above its average, then falls back; at most one every 0.28 s
   if (!above && d > .75) { above = true; peak = d; }
-  else if (above) { peak = Math.max(peak, d); if (d < .1) { above = false; if (now - lastStep > 280 && peak < 9) { lastStep = now; stepMove(); } } }
+  else if (above) { peak = Math.max(peak, d); if (d < .1) { above = false; if (now - lastStep > 280 && peak < 9) { lastStep = now; sensorStep(now); } } }
 }
 function onOrient(e) {
   let h = null;
@@ -209,7 +228,7 @@ $('bStart').onclick = async () => { if (running) { stop(); return; } if (!sim) a
 $('bGo').onclick = () => {
   if (!sim && heading === null) { banner('Waiting for the compass… move the phone in a slow figure 8, then try again.'); return; }
   offset = sim ? 0 : heading; if (sim) simHead = 0;
-  pos = {x: START.x + START.w / 2, y: START.y + START.h / 2}; trail = [{...pos}]; steps = 0; dist = 0;
+  pos = {x: START.x + START.w / 2, y: START.y + START.h / 2}; trail = [{...pos}]; steps = 0; dist = 0; pend = null; lastAcc = 0; gaps = [];
   running = true; log.startedAt = new Date().toISOString(); log.stepLength = stepLen; log.events.push({t: Date.now(), k: 'start', offset: Math.round(offset || 0), sim});
   $('bStart').textContent = 'Stop'; $('bStart').classList.remove('main'); $('bHere').disabled = false; $('bHere').classList.add('main');
   close(); follow = true; draw(); banner('Walk normally. The blue arrow should follow you.', 3000);
@@ -266,7 +285,7 @@ $('simS').onclick = stepMove; $('simL').onclick = () => { simHead = (simHead + 3
 let cal = null;
 $('mCal').onclick = async () => { if (!sim) await askSensors(); $('cSteps').textContent = '0 steps'; $('cGo').textContent = 'Start'; open('shCal'); };
 $('cGo').onclick = () => {
-  if (!cal) { cal = {n: 0, was: running}; running = true; offset = offset ?? heading ?? 0; $('cGo').textContent = 'Stop'; return; }
+  if (!cal) { pend = null; lastAcc = 0; gaps = []; cal = {n: 0, was: running}; running = true; offset = offset ?? heading ?? 0; $('cGo').textContent = 'Stop'; return; }
   const n = cal.n; running = cal.was; cal = null;
   if (n >= 4) { stepLen = Math.round(6 / n * 100) / 100; try { localStorage.setItem('wz_step', stepLen); } catch (e) {} log.events.push({t: Date.now(), k: 'calibrate', steps: n, stepLength: stepLen}); banner(`Step length set to ${stepLen.toFixed(2)} m (${n} steps for 6 m)`); }
   else banner('Too few steps counted. Try again, walking normally.');
